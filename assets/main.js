@@ -1,27 +1,102 @@
-const page=document.body.dataset.page||"home"; const navItems=[{"key": "company", "en": "COMPANY", "ko": "회사소개", "href": "company.html", "children": [["대표 인사말", "company.html"], ["비전", "vision.html"], ["회사 연혁", "company-profile.html"], ["특허 및 인증", "certifications.html"], ["고객사", "clients.html"]]}, {"key": "products", "en": "PRODUCTS", "ko": "제품소개", "href": "products.html", "children": [["에어샤워", "air-shower.html"], ["패스박스", "pass-box.html"], ["필터 유닛", "filter-units.html"], ["클린룸 장비", "cleanroom.html"], ["산업용 도어", "speed-door.html"], ["위생 설비", "hygiene.html"]]}, {"key": "location", "en": "LOCATION", "ko": "오시는 길", "href": "location.html", "children": [["회사 위치", "location.html"]]}, {"key": "cases", "en": "PROJECTS", "ko": "제작·설치사례", "href": "cases.html", "children": [["제작·설치사례 안내", "cases.html"]]}, {"key": "contact", "en": "SUPPORT", "ko": "고객지원", "href": "contact.html", "children": [["견적·기술 문의", "contact.html"], ["제품 사용 안내", "support.html"]]}];
-const brand=`<a class="brand" href="index.html" aria-label="피엔디산업 홈"><img src="assets/images/logo.png" alt="P&D INDUSTRY" width="85" height="68"></a>`;
+const page = document.body.dataset.page || "home";
+const isEnglish = document.documentElement.lang === "en";
+const localText = (ko, en) => isEnglish ? en : ko;
+const escapeHTML = value => String(value).replace(/[&<>"']/g, character => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+}[character]));
+const language = window.PNDLanguage;
+const assetPrefix = isEnglish ? "../assets/" : "assets/";
+const phoneNumber = localText("031-353-3389", "+82-31-353-3389");
+const phoneHref = localText("tel:0313533389", "tel:+82313533389");
+const navItems = [
+  { key: "company", en: "COMPANY", label: localText("회사소개", "Company"), subtitle: localText("회사소개", "About P&D"), href: "company.html", children: [
+    [localText("대표 인사말", "CEO Message"), "company.html"],
+    [localText("비전", "Vision"), "vision.html"],
+    [localText("회사 연혁", "Company History"), "company-profile.html"],
+    [localText("특허 및 인증", "Patents & Certifications"), "certifications.html"],
+    [localText("고객사", "Clients & Partners"), "clients.html"]
+  ]},
+  { key: "products", en: "PRODUCTS", label: localText("제품소개", "Products"), subtitle: localText("제품소개", "Our products"), href: "products.html", children: [
+    [localText("에어샤워", "Air Showers"), "air-shower.html"],
+    [localText("패스박스", "Pass Boxes"), "pass-box.html"],
+    [localText("필터 유닛", "Filter Units"), "filter-units.html"],
+    [localText("클린룸 장비", "Cleanroom Equipment"), "cleanroom.html"],
+    [localText("산업용 도어", "Industrial Doors"), "speed-door.html"],
+    [localText("위생 설비", "Hygiene Equipment"), "hygiene.html"]
+  ]},
+  { key: "location", en: "LOCATION", label: localText("오시는 길", "Location"), subtitle: localText("오시는 길", "Find us"), href: "location.html", children: [
+    [localText("회사 위치", "Find Us"), "location.html"]
+  ]},
+  { key: "cases", en: "PROJECTS", label: localText("제작·설치사례", "Projects"), subtitle: localText("제작·설치사례", "Project stories"), href: "cases.html", children: [
+    [localText("제작·설치사례 안내", "Manufacturing & Installation"), "cases.html"]
+  ]},
+  { key: "contact", en: "SUPPORT", label: localText("고객지원", "Support"), subtitle: localText("고객지원", "Contact us"), href: "contact.html", children: [
+    [localText("견적·기술 문의", "Quotes & Technical Enquiries"), "contact.html"],
+    [localText("제품 사용 안내", "Product Support"), "support.html"]
+  ]}
+];
+const brand = `<a class="brand" href="index.html" aria-label="${localText("피엔디산업 홈", "P&D INDUSTRY home")}"><img src="${assetPrefix}images/logo.png" alt="P&D INDUSTRY" width="85" height="68"></a>`;
+const currentFile = document.body.dataset.pageName || "index.html";
+const languageHref = target => language ? language.urlFor(target, { explicit: true }).href
+  : (target === "en" ? (isEnglish ? "" : "en/") : (isEnglish ? "../" : "")) + currentFile;
+const languageSwitch = `<div class="language-switch" data-language="${isEnglish ? "en" : "ko"}" role="group" aria-label="${localText("언어 선택", "Choose language")}">
+  <a href="${escapeHTML(languageHref("ko"))}" data-language-target="ko" lang="ko" hreflang="ko" aria-label="한국어"${!isEnglish ? ' aria-current="true"' : ""}>KO</a>
+  <a href="${escapeHTML(languageHref("en"))}" data-language-target="en" lang="en" hreflang="en" aria-label="English"${isEnglish ? ' aria-current="true"' : ""}>EN</a>
+</div>`;
+
 const header = document.querySelector("[data-site-header]");
 if (header) {
   header.innerHTML = `
-    <a class="skip-link" href="#main">본문 바로가기</a>
+    <a class="skip-link" href="#main">${localText("본문 바로가기", "Skip to content")}</a>
     <header class="site-header">
       <div class="container header-inner">
         ${brand}
-        <nav class="desktop-nav" aria-label="주 메뉴">
-          ${navItems.map(item => `<div class="nav-item"><a href="${item.href}" class="nav-link ${page === item.key || (page === "notices" && item.key === "contact") ? "active" : ""}" aria-expanded="false" aria-controls="mega-all">${item.en}<span>${item.ko}</span></a></div>`).join("")}
-          <div class="mega-menu mega-all" id="mega-all"><div class="container all-menu-inner">${navItems.map(item => `<section class="all-menu-column" aria-label="${item.ko}"><h2><a href="${item.href}"><small>${item.en}</small>${item.ko}</a></h2><ul>${item.children.map(([label, href]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul></section>`).join("")}</div></div>
+        <nav class="desktop-nav" aria-label="${localText("주 메뉴", "Main navigation")}">
+          ${navItems.map(item => `<div class="nav-item"><a href="${item.href}" class="nav-link ${page === item.key || (page === "notices" && item.key === "contact") ? "active" : ""}" aria-expanded="false" aria-controls="mega-all">${item.en}<span>${escapeHTML(item.subtitle)}</span></a></div>`).join("")}
+          <div class="mega-menu mega-all" id="mega-all"><div class="container all-menu-inner">${navItems.map(item => `<section class="all-menu-column" aria-label="${escapeHTML(item.label)}"><h2><a href="${item.href}"><small>${item.en}</small>${escapeHTML(item.label)}</a></h2><ul>${item.children.map(([label, href]) => `<li><a href="${href}">${escapeHTML(label)}</a></li>`).join("")}</ul></section>`).join("")}</div></div>
         </nav>
-        <a class="header-cta" href="contact.html">견적·기술 문의</a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기"><span></span></button>
+        <div class="header-actions">
+          <a class="header-cta" href="contact.html">${localText("견적·기술 문의", "Contact us")}</a>
+          ${languageSwitch}
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="${localText("메뉴 열기", "Open menu")}"><span></span></button>
+        </div>
       </div>
     </header>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴">
-      ${navItems.map(item => `<div class="mobile-nav-group"><div class="mobile-nav-heading"><a class="mobile-category-link" href="${item.href}"><span><b>${item.en}</b>${item.ko}</span></a><button type="button" class="mobile-submenu-toggle" aria-label="${item.ko} 하위 메뉴 펼치기" aria-expanded="false" aria-controls="mobile-${item.key}"><i aria-hidden="true">＋</i></button></div><div class="mobile-submenu" id="mobile-${item.key}">${item.children.map(([label, href]) => `<a href="${href}">${label}<span>→</span></a>`).join("")}</div></div>`).join("")}
+    <nav class="mobile-nav" id="mobile-nav" aria-label="${localText("모바일 메뉴", "Mobile navigation")}">
+      ${navItems.map(item => `<div class="mobile-nav-group"><div class="mobile-nav-heading"><a class="mobile-category-link" href="${item.href}"><span><b>${item.en}</b>${escapeHTML(item.subtitle)}</span></a><button type="button" class="mobile-submenu-toggle" aria-label="${escapeHTML(localText(item.label + " 하위 메뉴 펼치기", "Show " + item.label.toLowerCase() + " submenu"))}" aria-expanded="false" aria-controls="mobile-${item.key}"><i aria-hidden="true">＋</i></button></div><div class="mobile-submenu" id="mobile-${item.key}">${item.children.map(([label, href]) => `<a href="${href}">${escapeHTML(label)}<span aria-hidden="true">→</span></a>`).join("")}</div></div>`).join("")}
     </nav>`;
 }
 
-const footer = document.querySelector('[data-site-footer]');if(footer)footer.innerHTML=`<footer class="site-footer"><div class="container footer-main"><div class="footer-brand">${brand}<p>클린룸 및 공기조화 설비 전문 제조기업</p></div><nav class="footer-nav" aria-label="하단 메뉴">${navItems.map(item=>`<a href="${item.href}">${item.ko}</a>`).join('')}<a href="tel:0313533389">031-353-3389</a></nav></div><div class="container footer-meta"><p>㈜피엔디산업 · 대표 박은영</p><p>경기도 화성시 팔탄면 율암길 164-8</p><p>TEL 031-353-3389 · FAX 031-352-1249</p><p>© <span data-year></span> P&D INDUSTRY. All rights reserved.</p></div></footer>`;
+const footer = document.querySelector("[data-site-footer]");
+if (footer) footer.innerHTML = `<footer class="site-footer"><div class="container footer-main"><div class="footer-brand">${brand}<p>${localText("클린룸 및 공기조화 설비 전문 제조기업", "Specialist manufacturer of cleanroom and HVAC equipment")}</p></div><nav class="footer-nav" aria-label="${localText("하단 메뉴", "Footer navigation")}">${navItems.map(item => `<a href="${item.href}">${escapeHTML(item.label)}</a>`).join("")}<a href="${phoneHref}">${phoneNumber}</a></nav></div><div class="container footer-meta"><p>${localText("㈜피엔디산업 · 대표 박은영", "P&D INDUSTRY Co., Ltd. · CEO Park Eun-young")}</p><p>${localText("경기도 화성시 팔탄면 율암길 164-8", "164-8 Yuram-gil, Paltan-myeon, Hwaseong-si, Gyeonggi-do, Republic of Korea")}</p><p>TEL ${phoneNumber} · FAX ${localText("031-352-1249", "+82-31-352-1249")}</p><p>© <span data-year></span> P&D INDUSTRY. All rights reserved.</p></div></footer>`;
 document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
+
+const languageLinks = [...document.querySelectorAll("[data-language-target]")];
+let languageNavigationTimer;
+function refreshLanguageLinks() {
+  languageLinks.forEach(link => { link.href = languageHref(link.dataset.languageTarget); });
+}
+languageLinks.forEach(link => {
+  link.addEventListener("click", event => {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const target = link.dataset.languageTarget;
+    if (language) language.remember(target);
+    clearTimeout(languageNavigationTimer);
+    event.preventDefault();
+    link.closest(".language-switch").dataset.language = target;
+    if (target === (isEnglish ? "en" : "ko")) return;
+    const destination = languageHref(target);
+    const delay = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 160;
+    languageNavigationTimer = setTimeout(() => location.assign(destination), delay);
+  });
+});
+window.addEventListener("hashchange", refreshLanguageLinks);
+window.addEventListener("popstate", refreshLanguageLinks);
+window.addEventListener("pageshow", () => {
+  clearTimeout(languageNavigationTimer);
+  document.querySelectorAll(".language-switch").forEach(group => { group.dataset.language = isEnglish ? "en" : "ko"; });
+  refreshLanguageLinks();
+});
 
 const toggle = document.querySelector(".menu-toggle");
 const mobileNav = document.querySelector(".mobile-nav");
@@ -29,7 +104,7 @@ if (toggle && mobileNav) {
   toggle.addEventListener("click", () => {
     const open = toggle.getAttribute("aria-expanded") !== "true";
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+    toggle.setAttribute("aria-label", open ? localText("메뉴 닫기", "Close menu") : localText("메뉴 열기", "Open menu"));
     mobileNav.classList.toggle("open", open);
     document.body.classList.toggle("menu-open", open);
   });
@@ -115,7 +190,7 @@ document.addEventListener("click", event => {
 function closeMobileMenu() {
   if (!toggle || !mobileNav) return;
   toggle.setAttribute("aria-expanded", "false");
-  toggle.setAttribute("aria-label", "메뉴 열기");
+  toggle.setAttribute("aria-label", localText("메뉴 열기", "Open menu"));
   mobileNav.classList.remove("open");
   document.body.classList.remove("menu-open");
 }
@@ -167,7 +242,7 @@ if ("IntersectionObserver" in window && sectionLinks.length) {
 }
 document.addEventListener("keydown", event => {
   if (event.key !== "Tab" || !mobileNav || !mobileNav.classList.contains("open")) return;
-  const focusable = [toggle, ...mobileNav.querySelectorAll("button, a")].filter(el => el.getClientRects().length);
+  const focusable = [...languageLinks, toggle, ...mobileNav.querySelectorAll("button, a")].filter(el => el.getClientRects().length);
   const first = focusable[0], last = focusable[focusable.length - 1];
   if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
   else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
@@ -186,7 +261,7 @@ if (homeSlider) {
   const pause = homeSlider.querySelector(".hp-slide-pause");
   const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
   let current = 0, timer = null, resetTimer = null, paused = motionPreference.matches, hovering = false, inView = true, moving = false;
-  function label() { pause.textContent = paused ? "자동 재생 시작" : "자동 재생 정지"; }
+  function label() { pause.textContent = paused ? localText("자동 재생 시작", "Play slideshow") : localText("자동 재생 정지", "Pause slideshow"); }
   function normalize() {
     clearTimeout(resetTimer);
     if (current === slides.length) {
