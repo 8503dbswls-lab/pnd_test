@@ -1,22 +1,18 @@
-# P&D INDUSTRY Website Starter
+# P&D INDUSTRY 홈페이지 — 검토용
 
-Static HTML/CSS/JS starter site intended for GitHub Pages.
+XYZTECH v43의 공통 CSS, 메가 메뉴, 모바일 메뉴, 메인 슬라이더 및 다중 HTML 구조를 바탕으로 P&D 브랜드에 맞춰 재구성했습니다. 이전 회사 사진과 정보는 포함하지 않았습니다.
 
-## Files
-- `index.html`: homepage (no HOME menu item; logo links to homepage)
-- `company.html`: company profile sections, including clients and Mongolian partnership under the clients section; the separate Business section has been removed
-- `products.html`: five product categories
-- `location.html`: location/contact placeholder
-- `cases.html`: Naver Blog outbound link placeholder
-- `support.html`: customer support placeholder
-- `assets/`: CSS and JavaScript
+## 실행 및 GitHub Pages
+- ZIP을 풀고 index.html을 열면 로컬에서 볼 수 있습니다.
+- 압축 내부 파일 전체를 저장소 최상위에 올리고 Settings > Pages > main / (root)를 선택합니다.
+- 현재 카페24 DNS 변경, CNAME 등록 및 실제 배포는 하지 않았습니다. 기존 홈페이지 운영에 영향을 주지 않습니다.
+- GitHub Pages의 사용 정책을 확인하고 회사 공식 사이트에 적용 가능한지 검토하십시오.
 
-## Before launch
-1. Replace all placeholder copy with verified company information.
-2. Set the Naver Blog URL in `cases.html` (`#blog-link`).
-3. Add approved company/customer logos and product images.
-4. Add verified address, phone, email, map, privacy policy and inquiry handling details.
-5. Confirm DNS control for `pndltd.com` before connecting the custom domain to GitHub Pages.
-
-## GitHub Pages
-Upload the contents of this folder to the root of a GitHub repository, enable Pages from the `main` branch and `/ (root)`, then configure the custom domain after DNS ownership/control is confirmed.
+## 검토 후 공개
+- 회사소개서 수록 로고, 제품 사진의 웹 공개 가능 여부를 확인하십시오.
+- 인증 증서 원본, 사업자등록증, 내부 상세 납품 목록 및 배선 매뉴얼은 공개하지 않았습니다. 인증의 현재 유효성, 몽골 파트너십 표현, 고객사 명칭 및 로고는 회사 확인 후 추가하십시오.
+- 전화/FAX/주소는 회사 제공 자료 기준이며 메일 주소는 자료 표기에 오류 가능성이 있어 게시하지 않았습니다.
+- 네이버 블로그는 https://blog.naver.com/pndltd 로 직접 연결합니다. 공개 전에 접속 확인하십시오.
+- 제품 분류는 6개로 재편하였으며 실제 사양은 승인도면 및 현장 조건을 우선합니다.
+- 출처: 2026년 회사소개서(슬라이드 3–16, 21–34), 크린룸 및 위생제품 카탈로그, 에어샤워 사용설명서(제품 소개/HMI).
+- 대표 인사말은 회사소개 자료에 기반한 웹용 재작성 문안으로 공개 전 승인 필요.
