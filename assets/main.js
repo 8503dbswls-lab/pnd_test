@@ -22,7 +22,8 @@ const navItems = [
     [localText("필터 유닛", "Filter Units"), "filter-units.html"],
     [localText("클린룸 장비", "Cleanroom Equipment"), "cleanroom.html"],
     [localText("산업용 도어", "Industrial Doors"), "speed-door.html"],
-    [localText("위생 설비", "Hygiene Equipment"), "hygiene.html"]
+    [localText("위생 설비", "Hygiene Equipment"), "hygiene.html"],
+    [localText("카탈로그 자료실", "Catalog Downloads"), "products.html#catalogs"]
   ]},
   { key: "location", en: "LOCATION", label: localText("오시는 길", "Location"), subtitle: localText("오시는 길", "Find us"), href: "location.html", children: [
     [localText("회사 위치", "Find Us"), "location.html"]
