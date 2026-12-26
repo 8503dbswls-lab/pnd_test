@@ -34,7 +34,7 @@ const navItems = [
   ]},
   { key: "contact", en: "SUPPORT", label: localText("고객지원", "Support"), subtitle: localText("고객지원", "Contact us"), href: "contact.html", children: [
     [localText("견적·기술 문의", "Quotes & Technical Enquiries"), "contact.html"],
-    [localText("제품 사용 안내", "Product Support"), "support.html"]
+    [localText("사용설명서·유지관리", "Manuals & Support"), "support.html#manuals"]
   ]}
 ];
 const brand = `<a class="brand" href="index.html" aria-label="${localText("피엔디산업 홈", "P&D INDUSTRY home")}"><img src="${assetPrefix}images/logo.png" alt="P&D INDUSTRY" width="85" height="68"></a>`;

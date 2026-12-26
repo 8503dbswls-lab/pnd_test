@@ -1,0 +1,61 @@
+{
+  "operation": {
+    "label_ko": "운전·점검 가이드",
+    "label_en": "Operation & Inspection Guide",
+    "path": "assets/manuals/PND_Air_Shower_Operation_Guide_KO.pdf",
+    "pages": 13,
+    "bytes": 989991,
+    "sha256": "d21b631aa46be81049d87aa6d3bf78b85172f7e2799951fa17f2bc327b580925",
+    "language": "ko",
+    "type": "customer-manual-excerpt",
+    "scope": "PND air shower with the newer colour touch HMI shown in the source manuals",
+    "source": {
+      "file": "260703-PND_INDUSTRY_에어샤워_사용설명서_Rev02.pdf",
+      "pdf_pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25
+      ]
+    },
+    "contact": "010-5020-9533"
+  },
+  "hmi": {
+    "label_ko": "HMI 조작 화면 가이드",
+    "label_en": "HMI Screen Guide",
+    "path": "assets/manuals/PND_Air_Shower_HMI_Guide_KO.pdf",
+    "pages": 14,
+    "bytes": 3435046,
+    "sha256": "425a64dcb4e893173a9c8ced0d545234fc7900ebe201f68136117784eb703b17",
+    "language": "ko",
+    "type": "customer-manual-excerpt",
+    "scope": "PND air shower with the newer colour touch HMI shown in the source manuals",
+    "source": {
+      "file": "AIRSHOWER MANUAL.pdf",
+      "pdf_pages": [
+        2,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    "contact": "010-5020-9533"
+  }
+}
