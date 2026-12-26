@@ -1088,3 +1088,11 @@ body[data-view] .page-hero .breadcrumb{color:#65605b}
  .product-quick-actions .button{font-size:13px;gap:14px;padding:12px 16px}
  .catalog-library-actions{grid-column:1/-1}
 }
+
+/* Contact guidance */
+.pnd-call-note{max-width:760px;margin:20px 0;padding:15px 18px;border-left:3px solid var(--pnd-orange);background:#fff7ee;color:#665448;font-size:14px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
+.pnd-call-note strong{color:#8f3a13;font-weight:650}
+.hp-contact .pnd-call-note{max-width:660px;margin-top:20px;padding:0 0 0 15px;background:transparent;font-size:14px}
+.footer-call-note{margin:0 0 26px;max-width:760px;color:#665448;font-size:13px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
+.pnd-contact{white-space:nowrap}
+.footer-meta a:hover{color:var(--pnd-orange-dark)}

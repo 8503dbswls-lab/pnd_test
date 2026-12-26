@@ -4,8 +4,8 @@
     "label_en": "Air Shower",
     "path": "assets/catalogs/PND_Air_Shower_Catalog_KO.pdf",
     "pages": 3,
-    "bytes": 1537262,
-    "sha256": "aed0dddc47ecf8e498fce684b4d8047b2e35af90c08375ca66651a75cda80cdc",
+    "bytes": 1537263,
+    "sha256": "4e82726b8492a7b175cc0f95e0f2ec6a9a3ea3afaeaa0a0db4ea8f1fa77a496e",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -24,8 +24,8 @@
     "label_en": "Pass Box",
     "path": "assets/catalogs/PND_Pass_Box_Catalog_KO.pdf",
     "pages": 3,
-    "bytes": 716257,
-    "sha256": "41f37f09337dcaa60de199b8583e184d75492a08d65558df1c03ec605248b371",
+    "bytes": 716262,
+    "sha256": "ce3d9be5c9b93b8a99a77fefda26d36122ca61474da2ae9d54493cf031292ce3",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -50,8 +50,8 @@
     "label_en": "Filter Units & Relief Dampers",
     "path": "assets/catalogs/PND_Filter_Units_Catalog_KO.pdf",
     "pages": 9,
-    "bytes": 2706814,
-    "sha256": "78eacc68d47bd3b1d61f668025cea9c7caf9e66dc62c16311a781597ba7025e7",
+    "bytes": 2706815,
+    "sha256": "dc26e7278099b615978adab92b123b425becc07a5f905a8f36d872e32a59794a",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -101,7 +101,7 @@
     "path": "assets/catalogs/PND_Cleanroom_Equipment_Catalog_KO.pdf",
     "pages": 3,
     "bytes": 770508,
-    "sha256": "417254d5ecb8120153eac4d17a3df1debfc976e9d60fb19850b5fb1a22aeebbe",
+    "sha256": "9d7a0ecccd5c94b3279bdb401ae44dce723350a3e608a6e4f7026cb0fe856178",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -121,7 +121,7 @@
     "path": "assets/catalogs/PND_Industrial_Doors_Catalog_KO.pdf",
     "pages": 4,
     "bytes": 1785656,
-    "sha256": "c19f08f35ff19ff8d8814e3e88b8a3bfe8fb7003306a9c4b0ca60355fcb19392",
+    "sha256": "79047e635ac3df4ac938443bcb0932933e2df3ffcccbf70a7b67a2c488111e27",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -144,8 +144,8 @@
     "label_en": "Hygiene Equipment",
     "path": "assets/catalogs/PND_Hygiene_Equipment_Catalog_KO.pdf",
     "pages": 4,
-    "bytes": 1266475,
-    "sha256": "ac96e71a300851f06781fa029d32b4359f7c9935274c3ddd3f5228888f4417fc",
+    "bytes": 1266476,
+    "sha256": "85652b6afd2127c2873ab54e85678504b05c6a29264edf8ff951f19632187b91",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [

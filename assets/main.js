@@ -6,8 +6,9 @@ const escapeHTML = value => String(value).replace(/[&<>"']/g, character => ({
 }[character]));
 const language = window.PNDLanguage;
 const assetPrefix = isEnglish ? "../assets/" : "assets/";
-const phoneNumber = localText("031-353-3389", "+82-31-353-3389");
-const phoneHref = localText("tel:0313533389", "tel:+82313533389");
+const phoneNumber = localText("010-5020-9533", "+82-10-5020-9533");
+const phoneHref = localText("tel:01050209533", "tel:+821050209533");
+const phoneNotice = localText("전화 문의 시 ‘홈페이지를 보고 연락드렸습니다’라고 말씀해 주시면 더 빠른 상담이 가능합니다.", "When calling, please mention that you found us through our website so we can assist you more quickly.");
 const navItems = [
   { key: "company", en: "COMPANY", label: localText("회사소개", "Company"), subtitle: localText("회사소개", "About P&D"), href: "company.html", children: [
     [localText("대표 인사말", "CEO Message"), "company.html"],
@@ -69,7 +70,7 @@ if (header) {
 }
 
 const footer = document.querySelector("[data-site-footer]");
-if (footer) footer.innerHTML = `<footer class="site-footer"><div class="container footer-main"><div class="footer-brand">${brand}<p>${localText("클린룸 및 공기조화 설비 전문 제조기업", "Specialist manufacturer of cleanroom and HVAC equipment")}</p></div><nav class="footer-nav" aria-label="${localText("하단 메뉴", "Footer navigation")}">${navItems.map(item => `<a href="${item.href}">${escapeHTML(item.label)}</a>`).join("")}<a href="${phoneHref}">${phoneNumber}</a></nav></div><div class="container footer-meta"><p>${localText("㈜피엔디산업 · 대표 박은영", "P&D INDUSTRY Co., Ltd. · CEO Park Eun-young")}</p><p>${localText("경기도 화성시 팔탄면 율암길 164-8", "164-8 Yuram-gil, Paltan-myeon, Hwaseong-si, Gyeonggi-do, Republic of Korea")}</p><p>TEL ${phoneNumber} · FAX ${localText("031-352-1249", "+82-31-352-1249")}</p><p>© <span data-year></span> P&D INDUSTRY. All rights reserved.</p></div></footer>`;
+if (footer) footer.innerHTML = `<footer class="site-footer"><div class="container footer-main"><div class="footer-brand">${brand}<p>${localText("클린룸 및 공기조화 설비 전문 제조기업", "Specialist manufacturer of cleanroom and HVAC equipment")}</p></div><nav class="footer-nav" aria-label="${localText("하단 메뉴", "Footer navigation")}">${navItems.map(item => `<a href="${item.href}">${escapeHTML(item.label)}</a>`).join("")}<a href="${phoneHref}">${phoneNumber}</a></nav></div><div class="container"><p class="footer-call-note">${escapeHTML(phoneNotice)}</p></div><div class="container footer-meta"><p>${localText("㈜피엔디산업 · 대표 박은영", "P&D INDUSTRY Co., Ltd. · CEO Park Eun-young")}</p><p>${localText("경기도 화성시 팔탄면 율암길 164-8", "164-8 Yuram-gil, Paltan-myeon, Hwaseong-si, Gyeonggi-do, Republic of Korea")}</p><p>TEL <a href="${phoneHref}">${phoneNumber}</a> · FAX ${localText("031-352-1249", "+82-31-352-1249")}</p><p>© <span data-year></span> P&D INDUSTRY. All rights reserved.</p></div></footer>`;
 document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
 
 const languageLinks = [...document.querySelectorAll("[data-language-target]")];
