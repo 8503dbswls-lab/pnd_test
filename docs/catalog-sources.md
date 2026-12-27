@@ -1,32 +1,39 @@
 # 제품 카탈로그 발췌 기준
 
-홈페이지에서 제공하는 6개 PDF는 회사가 제공한 원본에서 해당 제품의 페이지 또는 제품 영역을 발췌한 자료입니다. 표지는 웹용으로 추가했으며 원본 사양은 수정하지 않았습니다. 파일 언어는 한국어입니다.
+개정일: 2026-12-27
 
-## 다운로드 구성
+홈페이지는 에어샤워기 → 헤파박스 → 패스박스를 우선 소개한다. 관련 설비와 기존 카탈로그 수록 설비는 아래에 배치한다. 제품별 PDF 12종은 한국어 원본의 해당 제품 자료를 모은 발췌본이며, 원본의 모델별 예시 사양을 하나의 현행 표준 사양으로 합치지 않는다.
 
-| 제품군 | 파일 | 총 쪽수(표지 포함) | 발췌 원본 |
-|---|---|---:|---|
-| 에어샤워 | [PND_Air_Shower_Catalog_KO.pdf](../assets/catalogs/PND_Air_Shower_Catalog_KO.pdf) | 3 | 피엔디 산업 카다록 (크린룸).pdf PDF 4쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 5쪽 |
-| 패스박스 | [PND_Pass_Box_Catalog_KO.pdf](../assets/catalogs/PND_Pass_Box_Catalog_KO.pdf) | 3 | 피엔디 산업 카다록 (크린룸).pdf PDF 16쪽<br>회사소개서_피엔디산업_REV.1 (26년도).pdf PDF 15쪽 (제품 영역) |
-| 필터 유닛·제어 | [PND_Filter_Units_Catalog_KO.pdf](../assets/catalogs/PND_Filter_Units_Catalog_KO.pdf) | 11 | 피엔디 산업 카다록 (크린룸).pdf PDF 8쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 9쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 10쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 11쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 12쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 13쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 14쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 18쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 19쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 20쪽 |
-| 클린룸 장비 | [PND_Cleanroom_Equipment_Catalog_KO.pdf](../assets/catalogs/PND_Cleanroom_Equipment_Catalog_KO.pdf) | 3 | 피엔디 산업 카다록 (크린룸).pdf PDF 15쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 17쪽 |
-| 스피드도어·산업용 도어 | [PND_Industrial_Doors_Catalog_KO.pdf](../assets/catalogs/PND_Industrial_Doors_Catalog_KO.pdf) | 4 | 피엔디 카다록.pdf PDF 9쪽<br>피엔디 카다록.pdf PDF 10쪽<br>피엔디 카다록.pdf PDF 11쪽 |
-| 위생 설비 | [PND_Hygiene_Equipment_Catalog_KO.pdf](../assets/catalogs/PND_Hygiene_Equipment_Catalog_KO.pdf) | 4 | 피엔디 카다록.pdf PDF 6쪽<br>피엔디 카다록.pdf PDF 7쪽 (제품 영역)<br>피엔디 카다록.pdf PDF 8쪽 |
+## 제품별 다운로드
 
-## 필터 유닛·제어 출처 보완
+| 제품 | PDF | 쪽수 | 용량 | 출처 |
+|---|---|---:|---|---|
+| 에어샤워기 | [PND_Air_Shower_Catalog_KO.pdf](../assets/catalogs/PND_Air_Shower_Catalog_KO.pdf) | 10 | 5.8 MB | 피엔디 산업 카다록 (크린룸).pdf 4쪽 / 피엔디 산업 카다록 (크린룸).pdf 5쪽 / 피엔디 카다록.pdf 4쪽 / 피엔디 카다록.pdf 5쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 9쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 10쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 11쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 12쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 15쪽 (제품 영역) |
+| 헤파박스 | [PND_HEPA_Box_Catalog_KO.pdf](../assets/catalogs/PND_HEPA_Box_Catalog_KO.pdf) | 3 | 668 KB | 피엔디 산업 카다록 (크린룸).pdf 14쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 13쪽 (제품 영역) |
+| 패스박스 | [PND_Pass_Box_Catalog_KO.pdf](../assets/catalogs/PND_Pass_Box_Catalog_KO.pdf) | 4 | 989 KB | 피엔디 산업 카다록 (크린룸).pdf 16쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 15쪽 (제품 영역) / 피엔디 카다록.pdf 12쪽 (제품 영역) |
+| 필터 유닛·제어 | [PND_Filter_Units_Catalog_KO.pdf](../assets/catalogs/PND_Filter_Units_Catalog_KO.pdf) | 14 | 4.9 MB | 피엔디 산업 카다록 (크린룸).pdf 8쪽 / 피엔디 산업 카다록 (크린룸).pdf 9쪽 / 피엔디 산업 카다록 (크린룸).pdf 10쪽 / 피엔디 산업 카다록 (크린룸).pdf 11쪽 / 피엔디 산업 카다록 (크린룸).pdf 12쪽 / 피엔디 산업 카다록 (크린룸).pdf 13쪽 / 피엔디 산업 카다록 (크린룸).pdf 14쪽 / 피엔디 산업 카다록 (크린룸).pdf 18쪽 / 피엔디 산업 카다록 (크린룸).pdf 19쪽 / 피엔디 산업 카다록 (크린룸).pdf 20쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 13쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 14쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 17쪽 |
+| 클린룸 장비 | [PND_Cleanroom_Equipment_Catalog_KO.pdf](../assets/catalogs/PND_Cleanroom_Equipment_Catalog_KO.pdf) | 4 | 1.3 MB | 피엔디 산업 카다록 (크린룸).pdf 15쪽 / 피엔디 산업 카다록 (크린룸).pdf 17쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 16쪽 |
+| 스피드도어·산업용 도어 | [PND_Industrial_Doors_Catalog_KO.pdf](../assets/catalogs/PND_Industrial_Doors_Catalog_KO.pdf) | 6 | 3.0 MB | 피엔디 카다록.pdf 9쪽 / 피엔디 카다록.pdf 10쪽 / 피엔디 카다록.pdf 11쪽 / 피엔디 산업 카다록 (크린룸).pdf 6쪽 / 피엔디 산업 카다록 (크린룸).pdf 7쪽 |
+| 위생 설비 | [PND_Hygiene_Equipment_Catalog_KO.pdf](../assets/catalogs/PND_Hygiene_Equipment_Catalog_KO.pdf) | 4 | 1.2 MB | 피엔디 카다록.pdf 6쪽 / 피엔디 카다록.pdf 7쪽 (제품 영역) / 피엔디 카다록.pdf 8쪽 |
+| 공기조화기 | [PND_AHU_Catalog_KO.pdf](../assets/catalogs/PND_AHU_Catalog_KO.pdf) | 4 | 2.6 MB | 회사소개서_피엔디산업_REV.1 (26년도).pdf 18쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 19쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 20쪽 |
+| 공기 살균기 | [PND_Air_Sterilizer_Catalog_KO.pdf](../assets/catalogs/PND_Air_Sterilizer_Catalog_KO.pdf) | 2 | 376 KB | 피엔디 카다록.pdf 7쪽 (제품 영역) |
+| 금속 검출기 | [PND_Metal_Detector_Catalog_KO.pdf](../assets/catalogs/PND_Metal_Detector_Catalog_KO.pdf) | 2 | 374 KB | 피엔디 카다록.pdf 12쪽 (제품 영역) |
+| 이물질 흡입기 | [PND_Foreign_Matter_Extractor_Catalog_KO.pdf](../assets/catalogs/PND_Foreign_Matter_Extractor_Catalog_KO.pdf) | 2 | 431 KB | 피엔디 카다록.pdf 13쪽 (제품 영역) |
+| 위생관리구역 구성 | [PND_Total_Cleaning_System_Catalog_KO.pdf](../assets/catalogs/PND_Total_Cleaning_System_Catalog_KO.pdf) | 2 | 595 KB | 피엔디 카다록.pdf 13쪽 (제품 영역) |
 
-- 필터 PDF는 표지 1쪽과 원본 10쪽으로 구성됩니다. 원본 8쪽은 FFU·EFU 소개, 9–11쪽은 **EFU 모델별 예시 사양**이며 FFU 공통 사양으로 묶지 않습니다.
-- 원본 12쪽은 BFU와 MCU 제품명·사진을 모두 보존한 전체 페이지입니다. 13쪽의 네 모델 표는 BFU 사양이며, 세로 제목에 MCU가 함께 표기되어 있어도 별도 MCU 사양표로 해석하지 않습니다.
-- 원본 19–20쪽의 L.C.U 자동제어 설명·구성도와 제어기 사진을 포함했습니다. 구성도와 모델 표기는 원본 예시이며, 실제 제어 범위와 호환성은 적용 조건에 따라 확인합니다.
-- 웹 이미지 `assets/images/efu.webp`는 원본 9쪽의 EFU BL 350-1206 사진, `assets/images/mcu.webp`는 원본 12쪽 하단의 MCU 사진, `assets/images/lcu-system.webp`는 원본 19쪽의 FFU 제어 구성도에서 발췌했습니다. 이미지의 모델별 특징을 전체 제품군의 공통 사양으로 확대하지 않습니다.
+## 원본 제품 자료 범위
 
-## 콘텐츠 관리
+- 크린룸 카탈로그 PDF 4–20쪽, 일반 카탈로그 PDF 4–13쪽, 2026년도 회사소개서 PDF 9–20쪽의 제품 페이지·제품 영역을 위 다운로드에 대응시켰다.
+- 일반 카탈로그 7쪽은 손 건조기와 공기 살균기, 12쪽은 금속 검출기와 패스박스, 13쪽은 이물질 흡입기와 위생관리구역으로 구분해 발췌한다.
+- 회사소개서 13쪽의 BFU와 HEPA 영역, 15쪽의 에어샤워와 패스박스 영역은 서로 다른 제품으로 유지한다.
+- 페이지별 원본 범위와 크롭 좌표는 [제품 출처 대응표](product-source-coverage.json), 파일 용량·쪽수·SHA-256은 `assets/catalogs/catalogs.json`에서 관리한다.
+- 이전 필터 PDF에서 복원한 BFU·MCU 전체 페이지와 L.C.U 설명·구성도는 유지했다. EFU 모델표를 FFU 공통 사양으로, BFU 표를 MCU 사양으로 바꾸지 않는다.
+- 회사소개서 PDF 25–34쪽의 이름만 있는 품목은 추가 설비 페이지 하단에 제작·납품 이력으로 표시하며 사양을 추정하지 않는다.
+- 원본의 인사말·목차·뒷표지·회사 등록증·인증서·전체 고객사 목록은 제품 PDF에 포함하지 않는다.
+- 한국어·영어 웹에서 같은 한국어 PDF를 제공한다. 영문 원본 매뉴얼·카탈로그가 새로 제공된 것은 아니다.
+- 기존 원본 첨부파일은 수정하지 않았다. 새 표지에는 현재 문의 번호를 사용한다.
+- 출처 페이지는 PDF 첫 페이지부터 센 물리 페이지 번호이며, 원본 인쇄 쪽수와 다를 수 있다.
 
-- 제품 상세의 역할·주요 기능·장점은 카탈로그와 2026년 회사소개서의 해당 제품 내용을 바탕으로 작성했습니다.
-- 영문 웹페이지도 같은 내용을 제공하며, 다운로드 버튼에는 PDF가 한국어임을 표시합니다.
-- 일반형 패스박스와 샤워링형, 실내형·실외형 도어, 연동 지원·미지원 손 소독기 등 모델별 기능을 구분합니다.
-- 필터 효율·청정도·전압·전력 등 원본의 모델별 예시 수치를 전체 제품의 보장 성능으로 확대하지 않습니다. 실제 제작 사양은 현장 조건과 승인도면을 기준으로 확인합니다.
-- 원본의 인사말, 뒷표지, 고객사 목록과 등록·인증서 페이지는 제품 다운로드에 넣지 않았습니다.
-- PDF 물리 페이지 번호와 원본에 인쇄된 쪽수는 서로 다를 수 있습니다. 위 표는 PDF의 첫 페이지부터 센 번호입니다.
-- 각 PDF의 출처 페이지와 제품 영역 발췌 여부는 파일 표지·페이지 하단 및 assets/catalogs/catalogs.json에 기록되어 있습니다.
-- 별도의 최신 제품 전용 원본을 받으면 해당 PDF를 교체하고, 한국어·영어 화면의 파일 크기·쪽수를 함께 갱신합니다.
+## 이미지 명칭 정정
+
+2026년도 회사소개서 PDF 13쪽을 기준으로, 기존에 뒤바뀌어 있던 `hepa.webp`와 `bfu.webp`를 정정했다. HEPA 이미지는 하단 HEPA Filter Unit, BFU 이미지는 상단 Blower Filter Unit 사진에 각각 대응한다. 사진을 다시 그리지 않았으며 관련 웹 이미지와 PDF 표지에 같은 구분을 적용한다.

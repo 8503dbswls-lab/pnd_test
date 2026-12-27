@@ -1,0 +1,640 @@
+{
+  "version": "20261227-coverage1",
+  "page_numbering": "1-based physical PDF pages",
+  "categories": {
+    "air-shower": {
+      "label_ko": "에어샤워",
+      "label_en": "Air Shower",
+      "filename": "PND_Air_Shower_Catalog_KO.pdf",
+      "photo": "air-cargo.webp",
+      "sources": [
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 4
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 5
+        },
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 4
+        },
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 5
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 9
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 10
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 11
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 12
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 15,
+          "crop_normalized": [
+            0.04,
+            0.12,
+            0.96,
+            0.555
+          ],
+          "topic": "Upper air shower photo and CAS model table"
+        }
+      ]
+    },
+    "hepa-box": {
+      "label_ko": "헤파박스",
+      "label_en": "HEPA Box / HEPA Filter Unit",
+      "filename": "PND_HEPA_Box_Catalog_KO.pdf",
+      "photo": "hepa.webp",
+      "sources": [
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 14
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 13,
+          "crop_normalized": [
+            0.04,
+            0.555,
+            0.96,
+            0.97
+          ],
+          "topic": "Lower HEPA unit photo and CHB model table"
+        }
+      ]
+    },
+    "pass-box": {
+      "label_ko": "패스박스",
+      "label_en": "Pass Box",
+      "filename": "PND_Pass_Box_Catalog_KO.pdf",
+      "photo": "passbox.webp",
+      "sources": [
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 16
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 15,
+          "crop_normalized": [
+            0.04,
+            0.555,
+            0.96,
+            0.97
+          ],
+          "topic": "Lower pass-box product regions"
+        },
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 12,
+          "crop_normalized": [
+            0,
+            0.449,
+            1,
+            1
+          ],
+          "topic": "Lower pass-box photos, features and SH-PB model table"
+        }
+      ]
+    },
+    "filter-units": {
+      "label_ko": "필터 유닛·제어",
+      "label_en": "Filter Units & Controls",
+      "filename": "PND_Filter_Units_Catalog_KO.pdf",
+      "photo": "ffu.webp",
+      "sources": [
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 8
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 9
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 10
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 11
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 12
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 13
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 14
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 18
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 19
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 20
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 13
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 14
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 17
+        }
+      ]
+    },
+    "cleanroom": {
+      "label_ko": "클린룸 장비",
+      "label_en": "Cleanroom Equipment",
+      "filename": "PND_Cleanroom_Equipment_Catalog_KO.pdf",
+      "photo": "booth.webp",
+      "sources": [
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 15
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 17
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 16
+        }
+      ]
+    },
+    "speed-door": {
+      "label_ko": "스피드도어·산업용 도어",
+      "label_en": "Speed Doors & Industrial Doors",
+      "filename": "PND_Industrial_Doors_Catalog_KO.pdf",
+      "photo": "speed.webp",
+      "sources": [
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 9
+        },
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 10
+        },
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 11
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 6
+        },
+        {
+          "source": "피엔디 산업 카다록 (크린룸).pdf",
+          "pdf_page": 7
+        }
+      ]
+    },
+    "ahu": {
+      "label_ko": "공기조화기",
+      "label_en": "Air Handling Unit",
+      "filename": "PND_AHU_Catalog_KO.pdf",
+      "photo": "ahu.webp",
+      "inquiry": true,
+      "sources": [
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 18
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 19
+        },
+        {
+          "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+          "pdf_page": 20
+        }
+      ]
+    },
+    "air-sterilizer": {
+      "label_ko": "공기 살균기",
+      "label_en": "Air Sterilizer",
+      "filename": "PND_Air_Sterilizer_Catalog_KO.pdf",
+      "photo": "air-sterilizer.webp",
+      "inquiry": true,
+      "sources": [
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 7,
+          "crop_normalized": [
+            0,
+            0.548,
+            1,
+            1
+          ],
+          "topic": "Lower air sterilizer product area"
+        }
+      ]
+    },
+    "metal-detector": {
+      "label_ko": "금속 검출기",
+      "label_en": "Metal Detector",
+      "filename": "PND_Metal_Detector_Catalog_KO.pdf",
+      "photo": "metal-detector.webp",
+      "inquiry": true,
+      "sources": [
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 12,
+          "crop_normalized": [
+            0,
+            0.09,
+            1,
+            0.449
+          ],
+          "topic": "Upper metal detector product area"
+        }
+      ]
+    },
+    "foreign-matter-extractor": {
+      "label_ko": "이물질 흡입기",
+      "label_en": "Foreign Matter Extractor",
+      "filename": "PND_Foreign_Matter_Extractor_Catalog_KO.pdf",
+      "photo": "foreign-matter-extractor.webp",
+      "inquiry": true,
+      "sources": [
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 13,
+          "crop_normalized": [
+            0,
+            0.09,
+            1,
+            0.456
+          ],
+          "topic": "Upper extractor product area, model table and controls"
+        }
+      ]
+    },
+    "total-cleaning-system": {
+      "label_ko": "위생관리구역",
+      "label_en": "Total Cleaning System",
+      "filename": "PND_Total_Cleaning_System_Catalog_KO.pdf",
+      "photo": "total-cleaning-system.webp",
+      "inquiry": true,
+      "sources": [
+        {
+          "source": "피엔디 카다록.pdf",
+          "pdf_page": 13,
+          "crop_normalized": [
+            0,
+            0.46,
+            1,
+            1
+          ],
+          "topic": "Lower complete hygiene zoning diagram"
+        }
+      ]
+    }
+  },
+  "coverage": {
+    "피엔디 산업 카다록 (크린룸).pdf": {
+      "4": [
+        {
+          "catalog": "air-shower",
+          "full_page": true
+        }
+      ],
+      "5": [
+        {
+          "catalog": "air-shower",
+          "full_page": true
+        }
+      ],
+      "6": [
+        {
+          "catalog": "speed-door",
+          "full_page": true
+        }
+      ],
+      "7": [
+        {
+          "catalog": "speed-door",
+          "full_page": true
+        }
+      ],
+      "8": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "9": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "10": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "11": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "12": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "13": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "14": [
+        {
+          "catalog": "hepa-box",
+          "full_page": true
+        },
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "15": [
+        {
+          "catalog": "cleanroom",
+          "full_page": true
+        }
+      ],
+      "16": [
+        {
+          "catalog": "pass-box",
+          "full_page": true
+        }
+      ],
+      "17": [
+        {
+          "catalog": "cleanroom",
+          "full_page": true
+        }
+      ],
+      "18": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "19": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "20": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ]
+    },
+    "피엔디 카다록.pdf": {
+      "4": [
+        {
+          "catalog": "air-shower",
+          "full_page": true
+        }
+      ],
+      "5": [
+        {
+          "catalog": "air-shower",
+          "full_page": true
+        }
+      ],
+      "6": [
+        {
+          "catalog": "hygiene",
+          "full_page": true
+        }
+      ],
+      "7": [
+        {
+          "catalog": "air-sterilizer",
+          "crop_normalized": [
+            0,
+            0.548,
+            1,
+            1
+          ]
+        },
+        {
+          "catalog": "hygiene",
+          "crop_normalized": [
+            0,
+            0,
+            1,
+            0.54
+          ]
+        }
+      ],
+      "8": [
+        {
+          "catalog": "hygiene",
+          "full_page": true
+        }
+      ],
+      "9": [
+        {
+          "catalog": "speed-door",
+          "full_page": true
+        }
+      ],
+      "10": [
+        {
+          "catalog": "speed-door",
+          "full_page": true
+        }
+      ],
+      "11": [
+        {
+          "catalog": "speed-door",
+          "full_page": true
+        }
+      ],
+      "12": [
+        {
+          "catalog": "pass-box",
+          "crop_normalized": [
+            0,
+            0.449,
+            1,
+            1
+          ]
+        },
+        {
+          "catalog": "metal-detector",
+          "crop_normalized": [
+            0,
+            0.09,
+            1,
+            0.449
+          ]
+        }
+      ],
+      "13": [
+        {
+          "catalog": "foreign-matter-extractor",
+          "crop_normalized": [
+            0,
+            0.09,
+            1,
+            0.456
+          ]
+        },
+        {
+          "catalog": "total-cleaning-system",
+          "crop_normalized": [
+            0,
+            0.46,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "회사소개서_피엔디산업_REV.1 (26년도).pdf": {
+      "9": [
+        {
+          "catalog": "air-shower",
+          "full_page": true
+        }
+      ],
+      "10": [
+        {
+          "catalog": "air-shower",
+          "full_page": true
+        }
+      ],
+      "11": [
+        {
+          "catalog": "air-shower",
+          "full_page": true
+        }
+      ],
+      "12": [
+        {
+          "catalog": "air-shower",
+          "full_page": true
+        }
+      ],
+      "13": [
+        {
+          "catalog": "hepa-box",
+          "crop_normalized": [
+            0.04,
+            0.555,
+            0.96,
+            0.97
+          ]
+        },
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "14": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "15": [
+        {
+          "catalog": "air-shower",
+          "crop_normalized": [
+            0.04,
+            0.12,
+            0.96,
+            0.555
+          ]
+        },
+        {
+          "catalog": "pass-box",
+          "crop_normalized": [
+            0.04,
+            0.555,
+            0.96,
+            0.97
+          ]
+        }
+      ],
+      "16": [
+        {
+          "catalog": "cleanroom",
+          "full_page": true
+        }
+      ],
+      "17": [
+        {
+          "catalog": "filter-units",
+          "full_page": true
+        }
+      ],
+      "18": [
+        {
+          "catalog": "ahu",
+          "full_page": true
+        }
+      ],
+      "19": [
+        {
+          "catalog": "ahu",
+          "full_page": true
+        }
+      ],
+      "20": [
+        {
+          "catalog": "ahu",
+          "full_page": true
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Source model series and figures are retained separately; no claim that they represent one current series.",
+    "All source product pages are mapped, while non-product covers, company organization, certificates and delivery lists are outside these catalogs.",
+    "The existing hygiene catalog is unchanged.",
+    "Crop gaps occur only around page furniture/white separators; source product headings, photographs, specifications and diagrams are retained."
+  ]
+}

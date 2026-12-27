@@ -8,7 +8,7 @@
   const pages = new Set([
     "index.html", "company.html", "vision.html", "company-profile.html",
     "certifications.html", "clients.html", "products.html", "air-shower.html",
-    "pass-box.html", "filter-units.html", "cleanroom.html", "speed-door.html",
+    "hepa-box.html", "catalog-equipment.html", "pass-box.html", "filter-units.html", "cleanroom.html", "speed-door.html",
     "hygiene.html", "location.html", "cases.html", "contact.html", "support.html",
     "404.html"
   ]);

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ahu",
+    "path": "assets/images/ahu.webp",
+    "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+    "pdf_page": 19,
+    "crop_normalized": [
+      0.55,
+      0.18,
+      0.79,
+      0.59
+    ],
+    "width": 1037,
+    "height": 997,
+    "bytes": 76476,
+    "sha256": "487f7929f19a350ea28645e830852ff3e5dc9e2945d6cc3e5629152d83aeadfa"
+  },
+  {
+    "id": "air-sterilizer",
+    "path": "assets/images/air-sterilizer.webp",
+    "source": "피엔디 카다록.pdf",
+    "pdf_page": 7,
+    "crop_normalized": [
+      0.466,
+      0.62,
+      0.924,
+      0.788
+    ],
+    "width": 819,
+    "height": 426,
+    "bytes": 17698,
+    "sha256": "1dec569cd99115ba89f09b04ce117847997e129fb0a0c98b6b41d229face9dfe"
+  },
+  {
+    "id": "metal-detector",
+    "path": "assets/images/metal-detector.webp",
+    "source": "피엔디 카다록.pdf",
+    "pdf_page": 12,
+    "crop_normalized": [
+      0.505,
+      0.126,
+      0.913,
+      0.447
+    ],
+    "width": 730,
+    "height": 812,
+    "bytes": 42446,
+    "sha256": "001d4465e774595e91ee73cbaf786ad9c489b780e11d37f117f948dd09db47f8"
+  },
+  {
+    "id": "foreign-matter-extractor",
+    "path": "assets/images/foreign-matter-extractor.webp",
+    "source": "피엔디 카다록.pdf",
+    "pdf_page": 13,
+    "crop_normalized": [
+      0.312,
+      0.158,
+      0.563,
+      0.369
+    ],
+    "width": 449,
+    "height": 534,
+    "bytes": 27890,
+    "sha256": "b642be595f7301fe2cc387dbaf476486ad700cef672e0810796dc5d7d35e6ac2"
+  },
+  {
+    "id": "total-cleaning-system",
+    "path": "assets/images/total-cleaning-system.webp",
+    "source": "피엔디 카다록.pdf",
+    "pdf_page": 13,
+    "crop_normalized": [
+      0,
+      0.534,
+      0.966,
+      0.962
+    ],
+    "width": 1200,
+    "height": 752,
+    "bytes": 94004,
+    "sha256": "8228c9bce975a0373c35f13a4f652f1c262f00845ce7fe7390d8155c3a149768"
+  }
+]

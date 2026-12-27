@@ -3,9 +3,9 @@
     "label_ko": "에어샤워",
     "label_en": "Air Shower",
     "path": "assets/catalogs/PND_Air_Shower_Catalog_KO.pdf",
-    "pages": 3,
-    "bytes": 1537263,
-    "sha256": "4e82726b8492a7b175cc0f95e0f2ec6a9a3ea3afaeaa0a0db4ea8f1fa77a496e",
+    "pages": 10,
+    "bytes": 6127930,
+    "sha256": "0b1697159941566e81d1230baf8268308156a091083fcfcb14e72a22b44d4337",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -16,6 +16,66 @@
       {
         "source": "피엔디 산업 카다록 (크린룸).pdf",
         "pdf_page": 5
+      },
+      {
+        "source": "피엔디 카다록.pdf",
+        "pdf_page": 4
+      },
+      {
+        "source": "피엔디 카다록.pdf",
+        "pdf_page": 5
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 9
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 10
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 11
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 12
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 15,
+        "crop_normalized": [
+          0.04,
+          0.12,
+          0.96,
+          0.555
+        ]
+      }
+    ]
+  },
+  "hepa-box": {
+    "label_ko": "헤파박스",
+    "label_en": "HEPA Box / HEPA Filter Unit",
+    "path": "assets/catalogs/PND_HEPA_Box_Catalog_KO.pdf",
+    "pages": 3,
+    "bytes": 684308,
+    "sha256": "62d37d9581caba93afb7ab78e9a32d3f5fd870dd7807f2053cdfae5457f88961",
+    "language": "ko",
+    "type": "catalog-excerpt",
+    "sources": [
+      {
+        "source": "피엔디 산업 카다록 (크린룸).pdf",
+        "pdf_page": 14
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 13,
+        "crop_normalized": [
+          0.04,
+          0.555,
+          0.96,
+          0.97
+        ]
       }
     ]
   },
@@ -23,9 +83,9 @@
     "label_ko": "패스박스",
     "label_en": "Pass Box",
     "path": "assets/catalogs/PND_Pass_Box_Catalog_KO.pdf",
-    "pages": 3,
-    "bytes": 716262,
-    "sha256": "ce3d9be5c9b93b8a99a77fefda26d36122ca61474da2ae9d54493cf031292ce3",
+    "pages": 4,
+    "bytes": 1013060,
+    "sha256": "d9a0cdedc383e72106d324feeacc99be259960136269590c6664f2caa45cd59e",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -42,6 +102,16 @@
           0.96,
           0.97
         ]
+      },
+      {
+        "source": "피엔디 카다록.pdf",
+        "pdf_page": 12,
+        "crop_normalized": [
+          0,
+          0.449,
+          1,
+          1
+        ]
       }
     ]
   },
@@ -49,9 +119,9 @@
     "label_ko": "필터 유닛·제어",
     "label_en": "Filter Units & Controls",
     "path": "assets/catalogs/PND_Filter_Units_Catalog_KO.pdf",
-    "pages": 11,
-    "bytes": 3415495,
-    "sha256": "8b29369a01d1b25f331f008fde54887d03eb667d833209134bd9bffbd7571896",
+    "pages": 14,
+    "bytes": 5184822,
+    "sha256": "ae16b823f51b032e999859845a43b6fdfd6b2e99a3b07d9ccea15a92d754545d",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -94,6 +164,18 @@
       {
         "source": "피엔디 산업 카다록 (크린룸).pdf",
         "pdf_page": 20
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 13
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 14
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 17
       }
     ]
   },
@@ -101,9 +183,9 @@
     "label_ko": "클린룸 장비",
     "label_en": "Cleanroom Equipment",
     "path": "assets/catalogs/PND_Cleanroom_Equipment_Catalog_KO.pdf",
-    "pages": 3,
-    "bytes": 770508,
-    "sha256": "9d7a0ecccd5c94b3279bdb401ae44dce723350a3e608a6e4f7026cb0fe856178",
+    "pages": 4,
+    "bytes": 1387664,
+    "sha256": "be332637cdefdbaaafd1c9937090e1e6df93e7ab890d79b78db761b797f2a7d6",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -114,6 +196,10 @@
       {
         "source": "피엔디 산업 카다록 (크린룸).pdf",
         "pdf_page": 17
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 16
       }
     ]
   },
@@ -121,9 +207,9 @@
     "label_ko": "스피드도어·산업용 도어",
     "label_en": "Speed Doors & Industrial Doors",
     "path": "assets/catalogs/PND_Industrial_Doors_Catalog_KO.pdf",
-    "pages": 4,
-    "bytes": 1785656,
-    "sha256": "79047e635ac3df4ac938443bcb0932933e2df3ffcccbf70a7b67a2c488111e27",
+    "pages": 6,
+    "bytes": 3161945,
+    "sha256": "b8551912928bf39ff3a527ea79f2f60aa45f33f89d2f934c1a12fbbce83cd857",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -138,6 +224,14 @@
       {
         "source": "피엔디 카다록.pdf",
         "pdf_page": 11
+      },
+      {
+        "source": "피엔디 산업 카다록 (크린룸).pdf",
+        "pdf_page": 6
+      },
+      {
+        "source": "피엔디 산업 카다록 (크린룸).pdf",
+        "pdf_page": 7
       }
     ]
   },
@@ -168,6 +262,118 @@
       {
         "source": "피엔디 카다록.pdf",
         "pdf_page": 8
+      }
+    ]
+  },
+  "ahu": {
+    "label_ko": "공기조화기",
+    "label_en": "Air Handling Unit",
+    "path": "assets/catalogs/PND_AHU_Catalog_KO.pdf",
+    "pages": 4,
+    "bytes": 2742972,
+    "sha256": "fbd00a39593dfb7950fd4b6cd03f82851c51656f08c735a3b112933f9aba484f",
+    "language": "ko",
+    "type": "catalog-excerpt",
+    "sources": [
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 18
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 19
+      },
+      {
+        "source": "회사소개서_피엔디산업_REV.1 (26년도).pdf",
+        "pdf_page": 20
+      }
+    ]
+  },
+  "air-sterilizer": {
+    "label_ko": "공기 살균기",
+    "label_en": "Air Sterilizer",
+    "path": "assets/catalogs/PND_Air_Sterilizer_Catalog_KO.pdf",
+    "pages": 2,
+    "bytes": 384865,
+    "sha256": "9cd844ee0eaf8322bb9afe499a536a0dbd3e8deb3e54bd4cdfcf31cff4d2fc56",
+    "language": "ko",
+    "type": "catalog-excerpt",
+    "sources": [
+      {
+        "source": "피엔디 카다록.pdf",
+        "pdf_page": 7,
+        "crop_normalized": [
+          0,
+          0.548,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "metal-detector": {
+    "label_ko": "금속 검출기",
+    "label_en": "Metal Detector",
+    "path": "assets/catalogs/PND_Metal_Detector_Catalog_KO.pdf",
+    "pages": 2,
+    "bytes": 383353,
+    "sha256": "e932f1691a90ab43b0ce987f47cdd5bb75df8cc4e91226da50ade32880122dc6",
+    "language": "ko",
+    "type": "catalog-excerpt",
+    "sources": [
+      {
+        "source": "피엔디 카다록.pdf",
+        "pdf_page": 12,
+        "crop_normalized": [
+          0,
+          0.09,
+          1,
+          0.449
+        ]
+      }
+    ]
+  },
+  "foreign-matter-extractor": {
+    "label_ko": "이물질 흡입기",
+    "label_en": "Foreign Matter Extractor",
+    "path": "assets/catalogs/PND_Foreign_Matter_Extractor_Catalog_KO.pdf",
+    "pages": 2,
+    "bytes": 441503,
+    "sha256": "f55c349fbae57ef18f0525f55529d86c1af641147c16923ed148dc96ce2b4700",
+    "language": "ko",
+    "type": "catalog-excerpt",
+    "sources": [
+      {
+        "source": "피엔디 카다록.pdf",
+        "pdf_page": 13,
+        "crop_normalized": [
+          0,
+          0.09,
+          1,
+          0.456
+        ]
+      }
+    ]
+  },
+  "total-cleaning-system": {
+    "label_ko": "위생관리구역",
+    "label_en": "Total Cleaning System",
+    "path": "assets/catalogs/PND_Total_Cleaning_System_Catalog_KO.pdf",
+    "pages": 2,
+    "bytes": 609607,
+    "sha256": "fb0b150fc78c1c900db1f2a22bafc5a17220c248a317b0aa073b3d92ddcf28d9",
+    "language": "ko",
+    "type": "catalog-excerpt",
+    "sources": [
+      {
+        "source": "피엔디 카다록.pdf",
+        "pdf_page": 13,
+        "crop_normalized": [
+          0,
+          0.46,
+          1,
+          1
+        ]
       }
     ]
   }

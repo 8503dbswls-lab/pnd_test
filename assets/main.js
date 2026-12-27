@@ -18,12 +18,14 @@ const navItems = [
     [localText("고객사", "Clients & Partners"), "clients.html"]
   ]},
   { key: "products", en: "PRODUCTS", label: localText("제품소개", "Products"), subtitle: localText("제품소개", "Our products"), href: "products.html", children: [
-    [localText("에어샤워", "Air Showers"), "air-shower.html"],
+    [localText("에어샤워기", "Air Showers"), "air-shower.html"],
+    [localText("헤파박스", "HEPA Boxes"), "hepa-box.html"],
     [localText("패스박스", "Pass Boxes"), "pass-box.html"],
     [localText("필터 유닛", "Filter Units"), "filter-units.html"],
     [localText("클린룸 장비", "Cleanroom Equipment"), "cleanroom.html"],
     [localText("산업용 도어", "Industrial Doors"), "speed-door.html"],
     [localText("위생 설비", "Hygiene Equipment"), "hygiene.html"],
+    [localText("카탈로그 수록 설비", "Additional Catalog Equipment"), "catalog-equipment.html"],
     [localText("카탈로그 자료실", "Catalog Downloads"), "products.html#catalogs"]
   ]},
   { key: "location", en: "LOCATION", label: localText("오시는 길", "Location"), subtitle: localText("오시는 길", "Find us"), href: "location.html", children: [

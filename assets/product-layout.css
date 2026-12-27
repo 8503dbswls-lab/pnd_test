@@ -24,6 +24,21 @@ body.product-detail-page .product-type-heading .section-kicker{display:block;lin
 .hp-business-card>p{margin-bottom:20px}
 .hp-card-bottom{margin-top:auto}
 
+/* Primary products remain together before related and catalog equipment. */
+.product-primary-grid .hp-business-card{border-top:3px solid var(--pnd-orange,#f36d2c)}
+.product-lineup-group{margin-top:48px;padding-top:34px;border-top:1px solid #eee3da}
+.product-lineup-heading{margin-bottom:22px;max-width:850px}
+.product-lineup-heading h3{font-size:27px;line-height:1.4;margin:8px 0 10px}
+.product-lineup-heading p{color:var(--muted);font-size:15px;line-height:1.8}
+.product-catalog-grid .hp-business-card{background:#fffdfa}
+.product-catalog-grid .hp-business-card figure{background:#fff}
+.product-detail-page .detail-nav-inner,.product-list-page .detail-nav-inner{justify-content:flex-start;gap:28px}
+@media(max-width:760px){
+ .product-lineup-group{margin-top:34px;padding-top:27px}
+ .product-lineup-heading h3{font-size:23px}
+ .product-detail-page .detail-nav-inner,.product-list-page .detail-nav-inner{gap:24px}
+}
+
 /* Compact the product-list introduction while retaining its navigation. */
 body.product-list-page .page-hero{padding:24px 0 20px}
 body.product-list-page .page-hero-inner{row-gap:8px}
