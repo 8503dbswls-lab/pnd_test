@@ -29,11 +29,11 @@ html[lang="ko"] body{
   letter-spacing:-.01em;
 }
 
-/* Light headlines; normal weight for smaller information and controls. */
+/* Regular headlines add emphasis while preserving the rounded typeface. */
 html[lang="ko"] h1,
 html[lang="ko"] .page-hero h1,
 html[lang="ko"] .hp-banner .hp-banner-frame h1{
-  font-weight:300;
+  font-weight:400;
   letter-spacing:-.035em;
 }
 html[lang="ko"] h2,
@@ -46,7 +46,7 @@ html[lang="ko"] .message-editorial .message-quote{
 html[lang="ko"] .hp-section-head h2,
 html[lang="ko"] .hp-engineering h2,
 html[lang="ko"] .hp-contact h2{
-  font-weight:300;
+  font-weight:400;
   letter-spacing:-.03em;
 }
 html[lang="ko"] h3,

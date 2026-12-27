@@ -3,8 +3,8 @@
 NanumSquareRound by NAVER is loaded locally on the Korean pages.
 The official WOFF2 files are included without modification.
 
-- Light (`NanumSquareRoundL.woff2`): 300, large headlines
-- Regular (`NanumSquareRoundR.woff2`): 400, body copy and controls
+- Light (`NanumSquareRoundL.woff2`): 300, retained as an available lighter weight
+- Regular (`NanumSquareRoundR.woff2`): 400, headlines, body copy and controls
 - Bold (`NanumSquareRoundB.woff2`): 700, important information and table labels
 
 Official CSS: https://hangeul.pstatic.net/hangeul_static/css/nanum-square-round.css
