@@ -286,7 +286,7 @@ if (homeSlider) {
   const dots = [...homeSlider.querySelectorAll("[data-slide]")];
   const pause = homeSlider.querySelector(".hp-slide-pause");
   const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let current = 0, timer = null, resetTimer = null, paused = motionPreference.matches, hovering = false, inView = true, moving = false;
+  let current = 0, timer = null, resetTimer = null, paused = motionPreference.matches, inView = true, moving = false;
   function label() { pause.textContent = paused ? localText("자동 재생 시작", "Play slideshow") : localText("자동 재생 정지", "Pause slideshow"); }
   function normalize() {
     clearTimeout(resetTimer);
@@ -312,16 +312,19 @@ if (homeSlider) {
   }
   function schedule() {
     clearTimeout(timer);
-    if (paused || hovering || !inView || document.hidden || homeSlider.contains(document.activeElement)) return;
+    if (paused || !inView || document.hidden) return;
     timer = setTimeout(() => { show(current + 1); schedule(); }, 5500);
   }
   homeSlider.querySelector(".hp-slider-controls").hidden = false;
   dots.forEach((dot, i) => dot.addEventListener("click", () => { show(i); paused = true; label(); schedule(); }));
   pause.addEventListener("click", () => { paused = !paused; label(); schedule(); });
-  homeSlider.addEventListener("pointerenter", () => { hovering = true; schedule(); });
-  homeSlider.addEventListener("pointerleave", () => { hovering = false; schedule(); });
-  homeSlider.addEventListener("focusin", schedule);
-  homeSlider.addEventListener("focusout", () => setTimeout(schedule, 0));
+  // Pause when navigating into the content; explicit Play can keep button focus.
+  homeSlider.addEventListener("focusin", event => {
+    if (event.target === pause) return;
+    paused = true;
+    label();
+    schedule();
+  });
   document.addEventListener("visibilitychange", schedule);
   motionPreference.addEventListener("change", () => { paused = motionPreference.matches; label(); schedule(); });
   if ("IntersectionObserver" in window) new IntersectionObserver(entries => { inView = entries[0].isIntersecting; schedule(); }, {threshold: .15}).observe(homeSlider);
