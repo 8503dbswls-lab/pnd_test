@@ -1,0 +1,83 @@
+/* P&D Korean typography — official, unmodified NAVER font files.
+   Font copyright and OFL: ./fonts/OFL.txt */
+@font-face{
+  font-family:"NanumSquareRound";
+  src:url("fonts/NanumSquareRoundL.woff2") format("woff2");
+  font-style:normal;
+  font-weight:300;
+  font-display:swap;
+}
+@font-face{
+  font-family:"NanumSquareRound";
+  src:url("fonts/NanumSquareRoundR.woff2") format("woff2");
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+@font-face{
+  font-family:"NanumSquareRound";
+  src:url("fonts/NanumSquareRoundB.woff2") format("woff2");
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+}
+
+html[lang="ko"] body{
+  font-family:"NanumSquareRound","Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Segoe UI",sans-serif;
+  font-weight:400;
+  font-synthesis:none;
+  letter-spacing:-.01em;
+}
+
+/* Light headlines; normal weight for smaller information and controls. */
+html[lang="ko"] h1,
+html[lang="ko"] .page-hero h1,
+html[lang="ko"] .hp-banner .hp-banner-frame h1{
+  font-weight:300;
+  letter-spacing:-.035em;
+}
+html[lang="ko"] h2,
+html[lang="ko"] .section-title,
+html[lang="ko"] .company-greeting-title,
+html[lang="ko"] .message-editorial .message-quote{
+  font-weight:400;
+  letter-spacing:-.025em;
+}
+html[lang="ko"] .hp-section-head h2,
+html[lang="ko"] .hp-engineering h2,
+html[lang="ko"] .hp-contact h2{
+  font-weight:300;
+  letter-spacing:-.03em;
+}
+html[lang="ko"] h3,
+html[lang="ko"] h4,
+html[lang="ko"] .hp-business-card h3,
+html[lang="ko"] .pnd-card h3{
+  font-weight:400;
+  letter-spacing:-.015em;
+}
+html[lang="ko"] .nav-link span,
+html[lang="ko"] .mobile-nav-heading b,
+html[lang="ko"] .mega-links a strong,
+html[lang="ko"] .all-menu-column h2,
+html[lang="ko"] .all-menu-column li a,
+html[lang="ko"] .header-cta,
+html[lang="ko"] .button,
+html[lang="ko"] .detail-nav a,
+html[lang="ko"] .product-jump{
+  font-weight:400;
+  letter-spacing:0;
+}
+html[lang="ko"] .pnd-table th,
+html[lang="ko"] strong,
+html[lang="ko"] .detail-nav a[aria-current="page"],
+html[lang="ko"] .detail-nav a[aria-current="location"]{
+  font-weight:700;
+}
+
+@media(max-width:560px){
+  html[lang="ko"] .hp-banner .hp-banner-frame h1{
+    letter-spacing:-.04em;
+    line-height:1.35;
+  }
+}
