@@ -1,0 +1,23 @@
+{
+  "base_url": "https://8503dbswls-lab.github.io/pnd_test/",
+  "updated": "2026-12-27",
+  "pages": {
+    "index.html": {"ko":"에어샤워기·헤파박스·패스박스를 중심으로 제품 자료, 제조 역량, 제작·설치사례와 상담 정보를 소개합니다.","en":"Explore P&D INDUSTRY air showers, HEPA boxes and pass boxes, with product catalogs, manufacturing capabilities and contact information.","image":"air-cargo.webp"},
+    "company.html": {"ko":"피엔디산업의 회사 개요, 보유 제조 설비, 주요 연혁과 대표 인사말·비전을 한 페이지에서 확인하세요.","en":"Learn about P&D INDUSTRY's company profile, manufacturing equipment, history, CEO message and values in one place.","image":"hero-equipment.webp"},
+    "certifications.html": {"ko":"회사소개서에 수록된 피엔디산업의 특허, ISO, 벤처기업 및 연구개발 관련 이력을 안내합니다. 증빙 자료는 문의해 주세요.","en":"Review the patents, ISO, venture-company and R&D credentials recorded in P&D INDUSTRY's company profile. Contact us for supporting documents.","image":"hero-equipment.webp"},
+    "clients.html": {"ko":"전자·반도체, 식품·위생, 제약·연구시설 등 산업별 납품 경험과 몽골 파트너십을 소개합니다.","en":"Explore P&D INDUSTRY's delivery experience across electronics, food, pharmaceutical and research facilities, plus its Mongolia partnerships.","image":"hero-room.webp"},
+    "products.html": {"ko":"에어샤워기·헤파박스·패스박스부터 관련 청정설비까지 사진으로 살펴보고 제품별 카탈로그를 내려받으세요.","en":"Browse air showers, HEPA boxes, pass boxes and related cleanroom equipment by photograph, and download product catalogs.","image":"air-cargo.webp"},
+    "air-shower.html": {"ko":"자동문·수동문·대물용 에어샤워기의 사진, 역할, 주요 기능과 사양 검토 사항을 확인하고 카탈로그·사용설명서를 찾아보세요.","en":"View automatic-door, manual-door and cargo air showers, compare functions and specification considerations, and find catalogs and manuals.","image":"air-cargo.webp"},
+    "hepa-box.html": {"ko":"헤파박스의 사진과 청정공기 공급 역할, 필터·덕트·재질 검토 사항을 살펴보고 헤파박스 전용 카탈로그를 내려받으세요.","en":"Explore HEPA box photographs, clean-air supply functions and filter, duct and material considerations, with a dedicated HEPA catalog.","image":"hepa.webp"},
+    "pass-box.html": {"ko":"일반형·샤워링형 패스박스와 맞춤 제작 이력, 물품 전달 기능 및 설치 검토 사항을 확인하세요. 제품 카탈로그를 제공합니다.","en":"Explore standard and showering pass boxes, documented custom configurations, material-transfer functions and installation considerations.","image":"passbox-shower.webp"},
+    "filter-units.html": {"ko":"BFU·FFU·EFU·MCU, 헤파박스와 릴리프 댐퍼, L.C.U 제어 구성을 살펴보고 필터 유닛·제어 종합 카탈로그를 확인하세요.","en":"Review BFU, FFU, EFU and MCU equipment, HEPA boxes, relief dampers and L.C.U controls in the combined filter-unit catalog.","image":"ffu.webp"},
+    "cleanroom.html": {"ko":"클린부스·클린벤치·클린라커의 사진, 기능과 적용 환경을 살펴보고 청정 작업공간 구성에 필요한 검토 사항을 확인하세요.","en":"View clean booths, clean benches and clean lockers, with their functions, application environments and planning considerations.","image":"booth.webp"},
+    "speed-door.html": {"ko":"스피드도어·방열문·슬라이딩 도어의 구성과 출입구 적용 조건을 살펴보고 산업용 도어 카탈로그를 내려받으세요.","en":"Explore speed doors, insulated doors and sliding doors, including entrance requirements and the industrial-door catalog.","image":"speed.webp"},
+    "hygiene.html": {"ko":"손 세정대, 손 소독기·건조기, 장화 세척 장비의 기능과 작업장 입실 동선에 필요한 위생 설비를 살펴보세요.","en":"Review hand-washing stations, hand sanitizers and dryers, and boot-cleaning equipment for workplace entry hygiene.","image":"hygiene.webp"},
+    "catalog-equipment.html": {"ko":"기존 자료에 수록된 공기조화기, 공기 살균기, 금속 검출기, 이물질 흡입기와 위생구역 구성을 소개합니다. 공급 여부는 개별 문의해 주세요.","en":"Browse AHUs, air sterilizers, metal detectors, foreign-matter extractors and hygiene layouts from existing catalogs. Confirm availability individually.","image":"ahu.webp"},
+    "location.html": {"ko":"경기도 화성시 팔탄면 율암길 164-8에 위치한 피엔디산업의 주소, 지도 연결 및 전화 문의 정보를 확인하세요.","en":"Find P&D INDUSTRY at 164-8 Yuram-gil, Paltan-myeon, Hwaseong-si, with a map link and telephone contact information.","image":"hero-equipment.webp"},
+    "cases.html": {"ko":"피엔디산업 네이버 블로그에서 제품 제작 과정, 납품·설치사례와 최신 프로젝트를 확인할 수 있도록 안내합니다.","en":"Visit the P&D INDUSTRY Naver blog for manufacturing processes, delivery and installation stories, and recent projects.","image":"hero-tunnel.webp"},
+    "contact.html": {"ko":"피엔디산업의 제품 사양·견적 상담과 전화 문의를 안내합니다. 제품 종류, 설치 환경, 필요 사양과 희망 납기를 준비해 주세요.","en":"Contact P&D INDUSTRY for quotations and technical enquiries. Prepare the product type, installation environment, specifications and requested schedule.","image":"air-cargo.webp"},
+    "support.html": {"ko":"컬러 터치 HMI 적용 에어샤워기의 운전·점검 가이드와 HMI 조작 화면 가이드를 보고 내려받으세요. 적용 화면을 먼저 확인해 주세요.","en":"Read and download air-shower operation, maintenance and color-touch HMI guides. Compare the illustrated controls with your installed equipment.","image":"air-shower-hmi-preview.webp"}
+  }
+}

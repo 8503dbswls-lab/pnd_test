@@ -11,9 +11,7 @@ const phoneHref = localText("tel:01050209533", "tel:+821050209533");
 const phoneNotice = localText("전화 문의 시 ‘홈페이지를 보고 연락드렸습니다’라고 말씀해 주시면 더 빠른 상담이 가능합니다.", "When calling, please mention that you found us through our website so we can assist you more quickly.");
 const navItems = [
   { key: "company", en: "COMPANY", label: localText("회사소개", "Company"), subtitle: localText("회사소개", "About P&D"), href: "company.html", children: [
-    [localText("대표 인사말", "CEO Message"), "company.html"],
-    [localText("비전", "Vision"), "vision.html"],
-    [localText("회사 연혁", "Company History"), "company-profile.html"],
+    [localText("회사소개", "About P&D"), "company.html"],
     [localText("특허 및 인증", "Patents & Certifications"), "certifications.html"],
     [localText("고객사", "Clients & Partners"), "clients.html"]
   ]},
@@ -28,12 +26,8 @@ const navItems = [
     [localText("카탈로그 수록 설비", "Additional Catalog Equipment"), "catalog-equipment.html"],
     [localText("카탈로그 자료실", "Catalog Downloads"), "products.html#catalogs"]
   ]},
-  { key: "location", en: "LOCATION", label: localText("오시는 길", "Location"), subtitle: localText("오시는 길", "Find us"), href: "location.html", children: [
-    [localText("회사 위치", "Find Us"), "location.html"]
-  ]},
-  { key: "cases", en: "PROJECTS", label: localText("제작·설치사례", "Projects"), subtitle: localText("제작·설치사례", "Project stories"), href: "cases.html", children: [
-    [localText("제작·설치사례 안내", "Manufacturing & Installation"), "cases.html"]
-  ]},
+  { key: "location", en: "LOCATION", label: localText("오시는 길", "Location"), subtitle: localText("오시는 길", "Find us"), href: "location.html", children: [] },
+  { key: "cases", en: "PROJECTS", label: localText("제작·설치사례", "Projects"), subtitle: localText("제작·설치사례", "Project stories"), href: "cases.html", children: [] },
   { key: "contact", en: "SUPPORT", label: localText("고객지원", "Support"), subtitle: localText("고객지원", "Contact us"), href: "contact.html", children: [
     [localText("견적·기술 문의", "Quotes & Technical Enquiries"), "contact.html"],
     [localText("사용설명서·유지관리", "Manuals & Support"), "support.html#manuals"]
@@ -56,8 +50,8 @@ if (header) {
       <div class="container header-inner">
         ${brand}
         <nav class="desktop-nav" aria-label="${localText("주 메뉴", "Main navigation")}">
-          ${navItems.map(item => `<div class="nav-item"><a href="${item.href}" class="nav-link ${page === item.key || (page === "notices" && item.key === "contact") ? "active" : ""}" aria-expanded="false" aria-controls="mega-all">${item.en}<span>${escapeHTML(item.subtitle)}</span></a></div>`).join("")}
-          <div class="mega-menu mega-all" id="mega-all"><div class="container all-menu-inner">${navItems.map(item => `<section class="all-menu-column" aria-label="${escapeHTML(item.label)}"><h2><a href="${item.href}"><small>${item.en}</small>${escapeHTML(item.label)}</a></h2><ul>${item.children.map(([label, href]) => `<li><a href="${href}">${escapeHTML(label)}</a></li>`).join("")}</ul></section>`).join("")}</div></div>
+          ${navItems.map(item => `<div class="nav-item" data-menu-key="${item.key}"><a href="${item.href}" class="nav-link ${page === item.key || (page === "notices" && item.key === "contact") ? "active" : ""}"${item.children.length ? ' aria-expanded="false" aria-controls="mega-all"' : ""}>${item.en}<span>${escapeHTML(item.subtitle)}</span></a></div>`).join("")}
+          <div class="mega-menu mega-all" id="mega-all"><div class="container all-menu-inner">${navItems.map(item => `<section class="all-menu-column" data-menu-key="${item.key}" aria-label="${escapeHTML(item.label)}"><h2><a href="${item.href}"><small>${item.en}</small>${escapeHTML(item.label)}</a></h2>${item.children.length ? `<ul>${item.children.map(([label, href]) => `<li><a href="${href}">${escapeHTML(label)}</a></li>`).join("")}</ul>` : ""}</section>`).join("")}</div></div>
         </nav>
         <div class="header-actions">
           <a class="header-cta" href="contact.html">${localText("견적·기술 문의", "Contact us")}</a>
@@ -66,8 +60,8 @@ if (header) {
         </div>
       </div>
     </header>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="${localText("모바일 메뉴", "Mobile navigation")}">
-      ${navItems.map(item => `<div class="mobile-nav-group"><div class="mobile-nav-heading"><a class="mobile-category-link" href="${item.href}"><span><b>${item.en}</b>${escapeHTML(item.subtitle)}</span></a><button type="button" class="mobile-submenu-toggle" aria-label="${escapeHTML(localText(item.label + " 하위 메뉴 펼치기", "Show " + item.label.toLowerCase() + " submenu"))}" aria-expanded="false" aria-controls="mobile-${item.key}"><i aria-hidden="true">＋</i></button></div><div class="mobile-submenu" id="mobile-${item.key}">${item.children.map(([label, href]) => `<a href="${href}">${escapeHTML(label)}<span aria-hidden="true">→</span></a>`).join("")}</div></div>`).join("")}
+    <nav class="mobile-nav" id="mobile-nav" aria-hidden="true" aria-label="${localText("모바일 메뉴", "Mobile navigation")}">
+      ${navItems.map(item => `<div class="mobile-nav-group${item.children.length ? "" : " mobile-nav-direct"}"><div class="mobile-nav-heading"><a class="mobile-category-link" href="${item.href}"><span><b>${item.en}</b>${escapeHTML(item.subtitle)}</span>${item.children.length ? "" : '<span class="mobile-direct-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>'}</a>${item.children.length ? `<button type="button" class="mobile-submenu-toggle" data-label-closed="${escapeHTML(localText(item.label + " 하위 메뉴 펼치기", "Show " + item.label.toLowerCase() + " submenu"))}" data-label-open="${escapeHTML(localText(item.label + " 하위 메뉴 접기", "Hide " + item.label.toLowerCase() + " submenu"))}" aria-label="${escapeHTML(localText(item.label + " 하위 메뉴 펼치기", "Show " + item.label.toLowerCase() + " submenu"))}" aria-expanded="false" aria-controls="mobile-${item.key}"><i aria-hidden="true">＋</i></button>` : ""}</div>${item.children.length ? `<div class="mobile-submenu" id="mobile-${item.key}">${item.children.map(([label, href]) => `<a href="${href}">${escapeHTML(label)}<span aria-hidden="true">→</span></a>`).join("")}</div>` : ""}</div>`).join("")}
     </nav>`;
 }
 
@@ -104,27 +98,28 @@ window.addEventListener("pageshow", () => {
 
 const toggle = document.querySelector(".menu-toggle");
 const mobileNav = document.querySelector(".mobile-nav");
+const mobileSubmenuButtons = [...document.querySelectorAll(".mobile-submenu-toggle")];
+function setMobileSubmenu(button, open) {
+  button.setAttribute("aria-expanded", String(open));
+  button.setAttribute("aria-label", open ? button.dataset.labelOpen : button.dataset.labelClosed);
+  button.closest(".mobile-nav-group").classList.toggle("open", open);
+}
 if (toggle && mobileNav) {
   toggle.addEventListener("click", () => {
     const open = toggle.getAttribute("aria-expanded") !== "true";
-    toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? localText("메뉴 닫기", "Close menu") : localText("메뉴 열기", "Open menu"));
-    mobileNav.classList.toggle("open", open);
-    document.body.classList.toggle("menu-open", open);
+    if (!open) { closeMobileMenu({ restoreFocus: true }); return; }
+    toggle.setAttribute("aria-expanded", "true");
+    toggle.setAttribute("aria-label", localText("메뉴 닫기", "Close menu"));
+    mobileNav.setAttribute("aria-hidden", "false");
+    mobileNav.classList.add("open");
+    document.body.classList.add("menu-open");
   });
 }
 
-document.querySelectorAll(".mobile-submenu-toggle").forEach(button => {
+mobileSubmenuButtons.forEach(button => {
   button.addEventListener("click", () => {
     const open = button.getAttribute("aria-expanded") === "true";
-    document.querySelectorAll(".mobile-submenu-toggle").forEach(item => {
-      item.setAttribute("aria-expanded", "false");
-      item.closest(".mobile-nav-group").classList.remove("open");
-    });
-    if (!open) {
-      button.setAttribute("aria-expanded", "true");
-      button.closest(".mobile-nav-group").classList.add("open");
-    }
+    mobileSubmenuButtons.forEach(item => setMobileSubmenu(item, item === button && !open));
   });
 });
 
@@ -148,33 +143,52 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
 const desktopItems = [...document.querySelectorAll(".nav-item")];
 const desktopNav = document.querySelector(".desktop-nav");
 const desktopPanel = document.querySelector("#mega-all");
+let desktopFocusRequest = 0;
 function closeDesktopMenus() {
+  cancelAnimationFrame(desktopFocusRequest);
+  desktopFocusRequest = 0;
   if (desktopNav) desktopNav.classList.remove("all-open");
   desktopItems.forEach(item => {
     item.classList.remove("is-open");
-    item.querySelector(".nav-link").setAttribute("aria-expanded", "false");
+    const trigger = item.querySelector(".nav-link[aria-controls]");
+    if (trigger) trigger.setAttribute("aria-expanded", "false");
   });
 }
 function openDesktopMenu(item) {
-  if (!desktopNav) return;
+  if (!desktopNav || !desktopPanel || !item.querySelector(".nav-link[aria-controls]")) return false;
   desktopNav.classList.add("all-open");
   desktopItems.forEach(other => {
     other.classList.toggle("is-open", other === item);
-    other.querySelector(".nav-link").setAttribute("aria-expanded", "true");
+    const trigger = other.querySelector(".nav-link[aria-controls]");
+    if (trigger) trigger.setAttribute("aria-expanded", "true");
   });
+  return true;
 }
 desktopItems.forEach(item => {
   const button = item.querySelector(".nav-link");
+  const hasChildren = button.hasAttribute("aria-controls");
   button.addEventListener("click", closeDesktopMenus);
   button.addEventListener("pointerenter", event => {
-    if (event.pointerType === "mouse") openDesktopMenu(item);
+    if (event.pointerType !== "mouse") return;
+    if (hasChildren) openDesktopMenu(item);
+    else closeDesktopMenus();
   });
+  if (!hasChildren) {
+    button.addEventListener("focus", closeDesktopMenus);
+    return;
+  }
   button.addEventListener("keydown", event => {
     if (event.key === "ArrowDown") {
       event.preventDefault();
-      openDesktopMenu(item);
-      const index = desktopItems.indexOf(item);
-      desktopPanel.querySelectorAll(".all-menu-column")[index].querySelector("li a").focus();
+      if (!openDesktopMenu(item)) return;
+      const firstLink = desktopPanel.querySelector(`[data-menu-key="${item.dataset.menuKey}"] li a`);
+      if (!firstLink) return;
+      cancelAnimationFrame(desktopFocusRequest);
+      // Let the visible menu style take effect before moving keyboard focus.
+      desktopFocusRequest = requestAnimationFrame(() => {
+        desktopFocusRequest = 0;
+        if (desktopNav.classList.contains("all-open") && document.activeElement === button) firstLink.focus({ preventScroll: true });
+      });
     }
   });
 });
@@ -186,17 +200,23 @@ if (desktopNav) {
 }
 const siteHeader = document.querySelector(".site-header");
 if (siteHeader) siteHeader.addEventListener("pointerleave", event => {
-  if (event.pointerType === "mouse" && !desktopPanel.contains(document.activeElement)) closeDesktopMenus();
+  if (event.pointerType === "mouse" && (!desktopPanel || !desktopPanel.contains(document.activeElement))) closeDesktopMenus();
 });
 document.addEventListener("click", event => {
   if (!event.target.closest(".desktop-nav")) closeDesktopMenus();
 });
-function closeMobileMenu() {
+function closeMobileMenu(options = {}) {
   if (!toggle || !mobileNav) return;
+  if (options.restoreFocus === true || mobileNav.contains(document.activeElement)) {
+    const destination = toggle.getClientRects().length ? toggle : document.querySelector(".site-header .brand");
+    if (destination) destination.focus({ preventScroll: true });
+  }
   toggle.setAttribute("aria-expanded", "false");
   toggle.setAttribute("aria-label", localText("메뉴 열기", "Open menu"));
+  mobileNav.setAttribute("aria-hidden", "true");
   mobileNav.classList.remove("open");
   document.body.classList.remove("menu-open");
+  mobileSubmenuButtons.forEach(button => setMobileSubmenu(button, false));
 }
 document.querySelectorAll(".mobile-submenu a, .mobile-category-link").forEach(link => link.addEventListener("click", closeMobileMenu));
 document.addEventListener("keydown", event => {
@@ -205,8 +225,7 @@ document.addEventListener("keydown", event => {
   if (openItem) openItem.querySelector(".nav-link").focus();
   closeDesktopMenus();
   if (mobileNav && mobileNav.classList.contains("open")) {
-    closeMobileMenu();
-    toggle.focus();
+    closeMobileMenu({ restoreFocus: true });
   }
 });
 window.matchMedia("(min-width: 901px)").addEventListener("change", () => {

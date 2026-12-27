@@ -1,0 +1,68 @@
+/* Company overview and legacy section links — 20261227-refine1. */
+body.company-page[data-view] .page-hero{padding:40px 0 38px}
+body.company-page[data-view] .masthead-label{font-size:13px;letter-spacing:.14em;margin-bottom:0}
+body.company-page[data-view] .page-hero h1{font-size:clamp(34px,4vw,52px);line-height:1.25}
+body.company-page[data-view] .company-section-nav .detail-nav-inner{justify-content:flex-start;gap:clamp(24px,3.7vw,48px)}
+body.company-page[data-view] .company-section-nav a{min-height:62px;font-size:14px;white-space:nowrap}
+body.company-page[data-view] .company-section{padding:70px 0 78px}
+.company-section[id]{scroll-margin-top:16px}
+.company-section .pnd-title{margin-bottom:26px}
+.company-section .pnd-title h2{font-size:clamp(27px,3vw,38px);line-height:1.35}
+.company-section .pnd-title p{max-width:760px;line-height:1.8}
+.company-page .section-soft{background:#fff8f1}
+.company-page .pnd-table{margin-top:0;table-layout:fixed;background:#fff}
+.company-page .pnd-table th{background:#fff2e6;width:28%;color:var(--ink)}
+.company-page .pnd-table th,.company-page .pnd-table td{padding:17px 20px;font-size:15px;line-height:1.8;border-color:#eadfd5;overflow-wrap:anywhere}
+.company-page .pnd-table tr:first-child>*{border-top:1px solid #eadfd5}
+.company-related-links{display:flex;flex-wrap:wrap;gap:8px 30px;margin-top:20px}
+.company-related-links .text-link{display:inline-flex;align-items:center;gap:12px;min-height:44px;margin:0;font-size:14px}
+.company-page .pnd-timeline{margin-bottom:0}
+.company-page .pnd-timeline li:last-child{border-bottom:1px solid var(--line)}
+.company-page .pnd-timeline p{font-size:16px;line-height:1.8}
+.company-page .pnd-split{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
+.company-page .pnd-split>img{margin-top:8px;aspect-ratio:4/3;object-fit:cover;max-height:420px}
+.company-page .pnd-prose{min-width:0}
+.company-page .pnd-prose p{font-size:16px;line-height:1.9}
+.company-page .pnd-prose p:last-child{margin-bottom:0}
+.company-page .company-greeting-title{font-size:clamp(24px,2.5vw,32px);line-height:1.45;letter-spacing:-.04em;margin:10px 0 0}
+.company-page .pnd-card h3{font-size:22px;line-height:1.5}
+.company-page .pnd-card p{line-height:1.85}
+.company-page .pnd-card .section-kicker{color:var(--pnd-orange-dark)}
+body.company-legacy-page[data-view] .company-moved{padding:80px 0;min-height:60vh;display:flex;align-items:center;background:#fff8f1}
+.company-moved-card{max-width:850px;margin-inline:auto;padding:40px;background:#fff;border:1px solid #eeded1;border-radius:16px;box-shadow:0 12px 40px #4e2f1408}
+.company-moved-card h1{font-size:clamp(27px,3.2vw,40px);line-height:1.4;letter-spacing:-.04em;margin:16px 0}
+.company-moved-card>p{color:var(--muted);line-height:1.9;margin-bottom:24px}
+.company-moved-card .button{white-space:normal;text-align:left;gap:14px;line-height:1.6}
+.company-moved-links{display:flex;flex-wrap:wrap;gap:8px 26px;border-top:1px solid #eee2d8;padding-top:18px;margin-top:28px}
+.company-moved-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--pnd-orange-dark);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.company-moved-card noscript p{font-size:14px;color:var(--muted);margin-top:18px}
+@media(max-width:900px){
+  body.company-page[data-view] .page-hero{padding:30px 0}
+  body.company-page[data-view] .company-section{padding:54px 0 60px}
+  .company-page .pnd-split{grid-template-columns:1fr;gap:26px}
+  .company-page .pnd-split>img{width:100%;max-height:380px;margin-top:0}
+  .company-page .pnd-grid{gap:15px}
+  .company-page .pnd-card{padding:22px}
+}
+@media(max-width:620px){
+  body.company-page[data-view] .company-section-nav .detail-nav-inner{gap:24px}
+  body.company-page[data-view] .company-section-nav a{min-height:56px;font-size:13px}
+  body.company-page[data-view] .company-section{padding:42px 0 48px}
+  .company-page .pnd-table th{width:31%}
+  .company-page .pnd-table th,.company-page .pnd-table td{padding:13px 11px;font-size:14px;line-height:1.8}
+  .company-page .pnd-timeline li{grid-template-columns:60px minmax(0,1fr);gap:16px;padding:20px 0}
+  .company-page .pnd-timeline strong{font-size:23px}
+  .company-page .pnd-timeline p,.company-page .pnd-prose p{font-size:15px}
+  .company-page .pnd-grid{grid-template-columns:1fr}
+  .company-page .pnd-card h3{font-size:21px}
+  .company-page .company-greeting-title{font-size:25px}
+  .company-related-links{gap:4px 24px}
+  body.company-legacy-page[data-view] .company-moved{padding:38px 0}
+  .company-moved-card{padding:26px 20px}
+  .company-moved-links{flex-direction:column;gap:2px}
+}
+@media print{
+  body.company-page[data-view] .company-section{padding:24px 0}
+  .company-page .company-section-nav{display:none}
+  .company-page .pnd-card,.company-page .pnd-table tr{break-inside:avoid}
+}

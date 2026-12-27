@@ -1,0 +1,33 @@
+/* Keep the product name and photographs prominent in the page introduction. */
+body.product-list-page[data-view] .masthead-label,
+body.product-detail-page[data-view] .masthead-label,
+body.inquiry-page[data-view] .masthead-label{
+  font-size:13px;line-height:1.5;letter-spacing:.13em;margin:0;font-weight:700;
+}
+body.product-list-page[data-view] .masthead-meta,
+body.product-detail-page[data-view] .masthead-meta,
+body.inquiry-page[data-view] .masthead-meta{display:none}
+body.product-list-page[data-view] .page-hero-inner,
+body.product-detail-page[data-view] .page-hero-inner,
+body.inquiry-page[data-view] .page-hero-inner{row-gap:7px}
+body.inquiry-page[data-view] .page-hero{padding:26px 0}
+.catalog-library-actions>.button.button-primary{color:#fff;font-size:14px;font-weight:650}
+.catalog-library-actions{gap:0}
+.catalog-library-info h3 a{text-underline-offset:4px}
+.catalog-library-info h3 a:hover{text-decoration:underline}
+.catalog-supply-note{padding:12px 15px;margin:0 0 20px;border-left:3px solid var(--pnd-orange,#f36d2c);background:#fff6ed;color:#76513b;font-size:14px;line-height:1.75;border-radius:0 7px 7px 0}
+.catalog-equipment-actions .supply-inquiry-link{background:#fff;border:1px solid #ddc8b8;color:#994110;font-size:14px;line-height:1.5}
+.catalog-equipment-actions .supply-inquiry-link:hover{background:#fff4e9;border-color:#c76b36}
+.inquiry-context{max-width:800px;margin:0 0 25px;padding:20px 24px;background:#fff7ef;border:1px solid #ecd9ca;border-radius:12px}
+.inquiry-context[hidden]{display:none}
+.inquiry-context>span{display:block;color:#7e5d48;font-size:13px;line-height:1.6;margin-bottom:5px}
+.inquiry-context>strong{display:block;font-size:22px;line-height:1.5;color:var(--ink,#222)}
+.inquiry-context>p{margin:8px 0 0;color:#66594f;font-size:14px;line-height:1.8}
+#inquiry{scroll-margin-top:155px}
+@media(max-width:760px){
+  body.inquiry-page[data-view] .page-hero{padding:18px 0}
+  .inquiry-context{padding:17px 18px}
+  .inquiry-context>strong{font-size:20px}
+  .catalog-supply-note{font-size:13px;padding:11px 13px}
+  #inquiry{scroll-margin-top:135px}
+}
