@@ -2,5 +2,6 @@
 .mobile-nav-direct .mobile-category-link{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .mobile-nav-direct .mobile-direct-arrow{display:grid;place-items:center;flex:0 0 48px}
 .mobile-direct-arrow svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-/* Visibility is immediate so the first ArrowDown can focus a submenu link. */
+/* Animate appearance, but never delay whether submenu links can receive focus. */
+.desktop-nav .mega-all{transition:opacity .2s ease,transform .2s ease}
 .desktop-nav.all-open .mega-all{visibility:visible;transition-delay:0s}

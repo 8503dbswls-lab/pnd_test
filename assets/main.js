@@ -184,7 +184,10 @@ desktopItems.forEach(item => {
       const firstLink = desktopPanel.querySelector(`[data-menu-key="${item.dataset.menuKey}"] li a`);
       if (!firstLink) return;
       cancelAnimationFrame(desktopFocusRequest);
-      // Let the visible menu style take effect before moving keyboard focus.
+      // Resolve the newly visible menu before scheduling focus. The stylesheet
+      // deliberately animates opacity/transform, never visibility itself.
+      // A lone rAF can otherwise run before a visibility transition starts.
+      desktopPanel.getBoundingClientRect();
       desktopFocusRequest = requestAnimationFrame(() => {
         desktopFocusRequest = 0;
         if (desktopNav.classList.contains("all-open") && document.activeElement === button) firstLink.focus({ preventScroll: true });
