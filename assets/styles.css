@@ -1150,3 +1150,13 @@ body[data-view] .page-hero .breadcrumb{color:#65605b}
 
 .manual-actions .manual-new-tab{display:inline-flex;align-items:center;gap:5px}
 .manual-new-tab svg{display:block;width:12px;height:12px;flex-shrink:0}
+
+/* FFU control-system overview, sourced from the cleanroom catalog. */
+#lcu-control{scroll-margin-top:16px}
+.product-control-section .pnd-split{align-items:start}
+.product-control-figure{margin:0;min-width:0}
+.product-control-figure>a:first-child{display:block;padding:16px;border:1px solid #eee2d7;border-radius:16px;background:#fff}
+.product-control-figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:0}
+.product-control-figure figcaption{margin-top:12px;font-size:13px;color:var(--muted);line-height:1.7}
+.product-control-section .product-feature-list{margin:0}
+.product-control-section .product-feature-list h3{font-size:18px;line-height:1.5;margin-bottom:7px}

@@ -46,12 +46,12 @@
     ]
   },
   "filter-units": {
-    "label_ko": "필터 유닛·릴리프댐퍼",
-    "label_en": "Filter Units & Relief Dampers",
+    "label_ko": "필터 유닛·제어",
+    "label_en": "Filter Units & Controls",
     "path": "assets/catalogs/PND_Filter_Units_Catalog_KO.pdf",
-    "pages": 9,
-    "bytes": 2706815,
-    "sha256": "dc26e7278099b615978adab92b123b425becc07a5f905a8f36d872e32a59794a",
+    "pages": 11,
+    "bytes": 3415495,
+    "sha256": "8b29369a01d1b25f331f008fde54887d03eb667d833209134bd9bffbd7571896",
     "language": "ko",
     "type": "catalog-excerpt",
     "sources": [
@@ -73,13 +73,7 @@
       },
       {
         "source": "피엔디 산업 카다록 (크린룸).pdf",
-        "pdf_page": 12,
-        "crop_normalized": [
-          0.12,
-          0.12,
-          0.94,
-          0.425
-        ]
+        "pdf_page": 12
       },
       {
         "source": "피엔디 산업 카다록 (크린룸).pdf",
@@ -92,6 +86,14 @@
       {
         "source": "피엔디 산업 카다록 (크린룸).pdf",
         "pdf_page": 18
+      },
+      {
+        "source": "피엔디 산업 카다록 (크린룸).pdf",
+        "pdf_page": 19
+      },
+      {
+        "source": "피엔디 산업 카다록 (크린룸).pdf",
+        "pdf_page": 20
       }
     ]
   },

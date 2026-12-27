@@ -8,10 +8,17 @@
 |---|---|---:|---|
 | 에어샤워 | [PND_Air_Shower_Catalog_KO.pdf](../assets/catalogs/PND_Air_Shower_Catalog_KO.pdf) | 3 | 피엔디 산업 카다록 (크린룸).pdf PDF 4쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 5쪽 |
 | 패스박스 | [PND_Pass_Box_Catalog_KO.pdf](../assets/catalogs/PND_Pass_Box_Catalog_KO.pdf) | 3 | 피엔디 산업 카다록 (크린룸).pdf PDF 16쪽<br>회사소개서_피엔디산업_REV.1 (26년도).pdf PDF 15쪽 (제품 영역) |
-| 필터 유닛·릴리프댐퍼 | [PND_Filter_Units_Catalog_KO.pdf](../assets/catalogs/PND_Filter_Units_Catalog_KO.pdf) | 9 | 피엔디 산업 카다록 (크린룸).pdf PDF 8쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 9쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 10쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 11쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 12쪽 (제품 영역)<br>피엔디 산업 카다록 (크린룸).pdf PDF 13쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 14쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 18쪽 |
+| 필터 유닛·제어 | [PND_Filter_Units_Catalog_KO.pdf](../assets/catalogs/PND_Filter_Units_Catalog_KO.pdf) | 11 | 피엔디 산업 카다록 (크린룸).pdf PDF 8쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 9쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 10쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 11쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 12쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 13쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 14쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 18쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 19쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 20쪽 |
 | 클린룸 장비 | [PND_Cleanroom_Equipment_Catalog_KO.pdf](../assets/catalogs/PND_Cleanroom_Equipment_Catalog_KO.pdf) | 3 | 피엔디 산업 카다록 (크린룸).pdf PDF 15쪽<br>피엔디 산업 카다록 (크린룸).pdf PDF 17쪽 |
 | 스피드도어·산업용 도어 | [PND_Industrial_Doors_Catalog_KO.pdf](../assets/catalogs/PND_Industrial_Doors_Catalog_KO.pdf) | 4 | 피엔디 카다록.pdf PDF 9쪽<br>피엔디 카다록.pdf PDF 10쪽<br>피엔디 카다록.pdf PDF 11쪽 |
 | 위생 설비 | [PND_Hygiene_Equipment_Catalog_KO.pdf](../assets/catalogs/PND_Hygiene_Equipment_Catalog_KO.pdf) | 4 | 피엔디 카다록.pdf PDF 6쪽<br>피엔디 카다록.pdf PDF 7쪽 (제품 영역)<br>피엔디 카다록.pdf PDF 8쪽 |
+
+## 필터 유닛·제어 출처 보완
+
+- 필터 PDF는 표지 1쪽과 원본 10쪽으로 구성됩니다. 원본 8쪽은 FFU·EFU 소개, 9–11쪽은 **EFU 모델별 예시 사양**이며 FFU 공통 사양으로 묶지 않습니다.
+- 원본 12쪽은 BFU와 MCU 제품명·사진을 모두 보존한 전체 페이지입니다. 13쪽의 네 모델 표는 BFU 사양이며, 세로 제목에 MCU가 함께 표기되어 있어도 별도 MCU 사양표로 해석하지 않습니다.
+- 원본 19–20쪽의 L.C.U 자동제어 설명·구성도와 제어기 사진을 포함했습니다. 구성도와 모델 표기는 원본 예시이며, 실제 제어 범위와 호환성은 적용 조건에 따라 확인합니다.
+- 웹 이미지 `assets/images/efu.webp`는 원본 9쪽의 EFU BL 350-1206 사진, `assets/images/mcu.webp`는 원본 12쪽 하단의 MCU 사진, `assets/images/lcu-system.webp`는 원본 19쪽의 FFU 제어 구성도에서 발췌했습니다. 이미지의 모델별 특징을 전체 제품군의 공통 사양으로 확대하지 않습니다.
 
 ## 콘텐츠 관리
 
