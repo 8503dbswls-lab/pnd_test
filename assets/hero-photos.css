@@ -1,0 +1,16 @@
+/* Portrait installation photos: show each complete product without cropping. */
+.hp-banner-portrait .hp-photo-window{
+  background:#f1ede7;
+}
+.hp-banner-portrait .hp-banner-slide img{
+  object-fit:contain;
+  object-position:center;
+}
+@media(max-width:900px){
+  .hp-banner-portrait .hp-photo-window{
+    width:min(var(--container),480px);
+    height:auto;
+    aspect-ratio:3 / 4;
+    flex:none;
+  }
+}

@@ -313,7 +313,7 @@ if (homeSlider) {
   function schedule() {
     clearTimeout(timer);
     if (paused || !inView || document.hidden) return;
-    timer = setTimeout(() => { show(current + 1); schedule(); }, 5500);
+    timer = setTimeout(() => { show(current + 1); schedule(); }, 3500);
   }
   homeSlider.querySelector(".hp-slider-controls").hidden = false;
   dots.forEach((dot, i) => dot.addEventListener("click", () => { show(i); paused = true; label(); schedule(); }));
