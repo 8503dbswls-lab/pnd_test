@@ -1,0 +1,23 @@
+/* Focus the home page on the three core products. */
+.home-premium .hp-banner-frame h1{font-size:clamp(32px,3.35vw,50px);line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+.hp-related-summary{margin-top:36px;padding-top:28px;border-top:1px solid #eadfd4}
+.hp-related-summary h3{font-size:22px;line-height:1.5;margin:6px 0 18px}
+.hp-related-links{display:flex;flex-wrap:wrap;gap:10px}
+.hp-related-links a{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;min-height:48px;padding:11px 17px;border:1px solid #e5dbd1;border-radius:10px;background:#fff;color:#4a3f35;font-size:14px;line-height:1.5}
+.hp-related-links a:hover{border-color:#d96a2a;color:#a54014;background:#fff8f1}
+.hp-related-links a:focus-visible{outline:3px solid #f6b78f;outline-offset:3px}
+.hp-related-links a span{color:#b5491b}
+.hp-related-summary>p{font-size:13px;line-height:1.8;color:#74695e;margin:16px 0 0}
+.company-equipment-date{display:block;margin-top:9px;font-size:12px;color:#75675d}
+@media(max-width:700px){
+ .home-premium .hp-banner-frame h1{font-size:clamp(30px,7.5vw,42px)}
+ .hp-related-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .hp-related-links a{gap:10px;font-size:13px;padding:11px 13px}
+ .hp-related-links a:last-child{grid-column:1/-1}
+}
+@media(max-width:360px){.hp-related-links{grid-template-columns:1fr}.hp-related-links a:last-child{grid-column:auto}}
+
+.company-profile-label{display:flex;align-items:baseline;gap:10px 18px;flex-wrap:wrap}
+.company-profile-label strong{font-size:16px;color:#4d3a2c}
+.company-profile-download .resource-actions{gap:10px}
+@media(max-width:620px){.company-profile-download .resource-actions{width:100%}.company-profile-download .resource-actions .button{width:auto;flex:1}}

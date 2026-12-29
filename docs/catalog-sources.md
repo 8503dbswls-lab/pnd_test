@@ -8,18 +8,18 @@
 
 | 제품 | PDF | 쪽수 | 용량 | 출처 |
 |---|---|---:|---|---|
-| 에어샤워기 | [PND_Air_Shower_Catalog_KO.pdf](../assets/catalogs/PND_Air_Shower_Catalog_KO.pdf) | 10 | 5.8 MB | 피엔디 산업 카다록 (크린룸).pdf 4쪽 / 피엔디 산업 카다록 (크린룸).pdf 5쪽 / 피엔디 카다록.pdf 4쪽 / 피엔디 카다록.pdf 5쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 9쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 10쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 11쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 12쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 15쪽 (제품 영역) |
-| 헤파박스 | [PND_HEPA_Box_Catalog_KO.pdf](../assets/catalogs/PND_HEPA_Box_Catalog_KO.pdf) | 3 | 668 KB | 피엔디 산업 카다록 (크린룸).pdf 14쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 13쪽 (제품 영역) |
-| 패스박스 | [PND_Pass_Box_Catalog_KO.pdf](../assets/catalogs/PND_Pass_Box_Catalog_KO.pdf) | 4 | 989 KB | 피엔디 산업 카다록 (크린룸).pdf 16쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 15쪽 (제품 영역) / 피엔디 카다록.pdf 12쪽 (제품 영역) |
-| 필터 유닛·제어 | [PND_Filter_Units_Catalog_KO.pdf](../assets/catalogs/PND_Filter_Units_Catalog_KO.pdf) | 14 | 4.9 MB | 피엔디 산업 카다록 (크린룸).pdf 8쪽 / 피엔디 산업 카다록 (크린룸).pdf 9쪽 / 피엔디 산업 카다록 (크린룸).pdf 10쪽 / 피엔디 산업 카다록 (크린룸).pdf 11쪽 / 피엔디 산업 카다록 (크린룸).pdf 12쪽 / 피엔디 산업 카다록 (크린룸).pdf 13쪽 / 피엔디 산업 카다록 (크린룸).pdf 14쪽 / 피엔디 산업 카다록 (크린룸).pdf 18쪽 / 피엔디 산업 카다록 (크린룸).pdf 19쪽 / 피엔디 산업 카다록 (크린룸).pdf 20쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 13쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 14쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 17쪽 |
+| 에어샤워기 | [PND_Air_Shower_Catalog_KO.pdf](../assets/catalogs/PND_Air_Shower_Catalog_KO.pdf) | 9 | 4.6 MB | 피엔디 산업 카다록 (크린룸).pdf 4쪽 / 피엔디 산업 카다록 (크린룸).pdf 5쪽 / 피엔디 카다록.pdf 4쪽 / 피엔디 카다록.pdf 5쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 9쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 10쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 11쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 12쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 15쪽 (제품 영역) |
+| 헤파박스 | [PND_HEPA_Box_Catalog_KO.pdf](../assets/catalogs/PND_HEPA_Box_Catalog_KO.pdf) | 3 | 611 KB | 피엔디 산업 카다록 (크린룸).pdf 14쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 13쪽 (제품 영역) |
+| 패스박스 | [PND_Pass_Box_Catalog_KO.pdf](../assets/catalogs/PND_Pass_Box_Catalog_KO.pdf) | 4 | 924 KB | 피엔디 산업 카다록 (크린룸).pdf 16쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 15쪽 (제품 영역) / 피엔디 카다록.pdf 12쪽 (제품 영역) |
+| 필터 유닛·제어 | [PND_Filter_Units_Catalog_KO.pdf](../assets/catalogs/PND_Filter_Units_Catalog_KO.pdf) | 17 | 6.0 MB | 피엔디 산업 카다록 (크린룸).pdf 8쪽 / 피엔디 산업 카다록 (크린룸).pdf 9쪽 / 피엔디 산업 카다록 (크린룸).pdf 10쪽 / 피엔디 산업 카다록 (크린룸).pdf 11쪽 / 피엔디 산업 카다록 (크린룸).pdf 12쪽 / 피엔디 산업 카다록 (크린룸).pdf 13쪽 / 피엔디 산업 카다록 (크린룸).pdf 14쪽 / 피엔디 산업 카다록 (크린룸).pdf 18쪽 / 피엔디 산업 카다록 (크린룸).pdf 19쪽 / 피엔디 산업 카다록 (크린룸).pdf 20쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 13쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 14쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 17쪽 |
 | 클린룸 장비 | [PND_Cleanroom_Equipment_Catalog_KO.pdf](../assets/catalogs/PND_Cleanroom_Equipment_Catalog_KO.pdf) | 4 | 1.3 MB | 피엔디 산업 카다록 (크린룸).pdf 15쪽 / 피엔디 산업 카다록 (크린룸).pdf 17쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 16쪽 |
 | 스피드도어·산업용 도어 | [PND_Industrial_Doors_Catalog_KO.pdf](../assets/catalogs/PND_Industrial_Doors_Catalog_KO.pdf) | 6 | 3.0 MB | 피엔디 카다록.pdf 9쪽 / 피엔디 카다록.pdf 10쪽 / 피엔디 카다록.pdf 11쪽 / 피엔디 산업 카다록 (크린룸).pdf 6쪽 / 피엔디 산업 카다록 (크린룸).pdf 7쪽 |
 | 위생 설비 | [PND_Hygiene_Equipment_Catalog_KO.pdf](../assets/catalogs/PND_Hygiene_Equipment_Catalog_KO.pdf) | 4 | 1.2 MB | 피엔디 카다록.pdf 6쪽 / 피엔디 카다록.pdf 7쪽 (제품 영역) / 피엔디 카다록.pdf 8쪽 |
-| 공기조화기 | [PND_AHU_Catalog_KO.pdf](../assets/catalogs/PND_AHU_Catalog_KO.pdf) | 4 | 2.6 MB | 회사소개서_피엔디산업_REV.1 (26년도).pdf 18쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 19쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 20쪽 |
-| 공기 살균기 | [PND_Air_Sterilizer_Catalog_KO.pdf](../assets/catalogs/PND_Air_Sterilizer_Catalog_KO.pdf) | 2 | 376 KB | 피엔디 카다록.pdf 7쪽 (제품 영역) |
-| 금속 검출기 | [PND_Metal_Detector_Catalog_KO.pdf](../assets/catalogs/PND_Metal_Detector_Catalog_KO.pdf) | 2 | 374 KB | 피엔디 카다록.pdf 12쪽 (제품 영역) |
-| 이물질 흡입기 | [PND_Foreign_Matter_Extractor_Catalog_KO.pdf](../assets/catalogs/PND_Foreign_Matter_Extractor_Catalog_KO.pdf) | 2 | 431 KB | 피엔디 카다록.pdf 13쪽 (제품 영역) |
-| 위생관리구역 구성 | [PND_Total_Cleaning_System_Catalog_KO.pdf](../assets/catalogs/PND_Total_Cleaning_System_Catalog_KO.pdf) | 2 | 595 KB | 피엔디 카다록.pdf 13쪽 (제품 영역) |
+| 공기조화기 | [PND_AHU_Catalog_KO.pdf](../assets/catalogs/PND_AHU_Catalog_KO.pdf) | 7 | 2.5 MB | 회사소개서_피엔디산업_REV.1 (26년도).pdf 18쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 19쪽 / 회사소개서_피엔디산업_REV.1 (26년도).pdf 20쪽 |
+| 공기 살균기 | [PND_Air_Sterilizer_Catalog_KO.pdf](../assets/catalogs/PND_Air_Sterilizer_Catalog_KO.pdf) | 2 | 326 KB | 피엔디 카다록.pdf 7쪽 (제품 영역) |
+| 금속 검출기 | [PND_Metal_Detector_Catalog_KO.pdf](../assets/catalogs/PND_Metal_Detector_Catalog_KO.pdf) | 2 | 302 KB | 피엔디 카다록.pdf 12쪽 (제품 영역) |
+| 이물질 흡입기 | [PND_Foreign_Matter_Extractor_Catalog_KO.pdf](../assets/catalogs/PND_Foreign_Matter_Extractor_Catalog_KO.pdf) | 2 | 378 KB | 피엔디 카다록.pdf 13쪽 (제품 영역) |
+| 위생관리구역 구성 | [PND_Total_Cleaning_System_Catalog_KO.pdf](../assets/catalogs/PND_Total_Cleaning_System_Catalog_KO.pdf) | 2 | 494 KB | 피엔디 카다록.pdf 13쪽 (제품 영역) |
 
 ## 원본 제품 자료 범위
 
@@ -37,3 +37,12 @@
 ## 이미지 명칭 정정
 
 2026년도 회사소개서 PDF 13쪽을 기준으로, 기존에 뒤바뀌어 있던 `hepa.webp`와 `bfu.webp`를 정정했다. HEPA 이미지는 하단 HEPA Filter Unit, BFU 이미지는 상단 Blower Filter Unit 사진에 각각 대응한다. 사진을 다시 그리지 않았으며 관련 웹 이미지와 PDF 표지에 같은 구분을 적용한다.
+
+## 2026-12-29 제품자료 편집
+
+- 고객용 제품자료 12종을 A4 세로 형식과 한국어 제품·모델 목차로 정리했다.
+- 반복되는 제품 사진과 동일 사양표는 중복을 줄였으며, 다른 모델의 고유 사양은 구분해 유지했다.
+- 에어샤워 사례에 포함되어 있던 BFU 사진과 캡션은 필터 유닛 자료의 BFU 영역으로 이동했다.
+- 제품자료 제목과 보기/다운로드 버튼은 한국어·영어 화면에서 동일한 규칙을 사용한다. 영문 화면도 한국어 PDF임을 표시한다.
+- 실제 제품 사양을 확정하거나 서로 다른 모델의 수치를 병합하지 않았다. 위 원본 출처 기록은 검증과 추후 개정을 위해 보존한다.
+- 개별 PDF의 최신 쪽수·용량·SHA-256·한국어 책갈피는 `assets/catalogs/catalogs.json`에 기록했다.

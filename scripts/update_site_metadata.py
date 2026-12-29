@@ -71,7 +71,7 @@ for p in sorted(ROOT.glob('*.html'))+sorted((ROOT/'en').glob('*.html')):
             metadata.append('<link rel="alternate" hreflang="'+code+'" href="'+base+rel+'">')
         for key,value in [('type','website'),('site_name','P&D INDUSTRY'),('title',title),('description',info[lang]),('url',url),('locale','en_US' if en else 'ko_KR'),('locale:alternate','ko_KR' if en else 'en_US'),('image',base+'assets/images/'+info['image']),('image:alt',title.split(' | ')[0])]:
             metadata.append(tag('og:'+key,value,'property'))
-        metadata.append(tag('twitter:card','summary_large_image'))
+        metadata.append(tag('twitter:card','summary' if info['image']=='pnd-icon.png' else 'summary_large_image'))
     head=head.rstrip()
     block='\n<!-- PND managed metadata -->\n'+'\n'.join(metadata)+'\n<!-- /PND managed metadata -->\n'
     result=original[:match.start()]+match.group(1)+head+block+match.group(3)+original[match.end():]

@@ -439,7 +439,7 @@ input::placeholder,textarea::placeholder{font-size:14px;color:#77848e}
 
 /* v28: standalone pages — industrial mastheads and editorial composition */
 body[data-view] .page-hero{background:#172028;color:white;padding:66px 0 54px;overflow:hidden;isolation:isolate}
-body[data-view] .page-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#11191ff5 15%,#11191fb8 55%,#11191f66),url("images/hero-room.webp") center 55%/cover}
+body[data-view] .page-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(115deg,#fff9f3 0%,#fff3e8 65%,#ffe8d7 100%)}
 body[data-view] .page-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 66%,#ffffff10 66%,#ffffff10 calc(66% + 1px),transparent calc(66% + 1px))}
 body[data-view] .page-hero-inner{row-gap:14px}
 body[data-view] .breadcrumb{color:#b4c2cc;margin-bottom:7px;font-size:10px}
@@ -942,7 +942,7 @@ body{background:#fff;color:var(--ink)}
 .footer-nav a:hover{color:var(--pnd-orange-dark)}
 .footer-meta{border-color:#e8ddd3}
 body[data-view] .page-hero{background:#fff3e8;color:var(--ink);border-bottom:1px solid #ebdfd4}
-body[data-view] .page-hero::before{background:linear-gradient(90deg,#fff7ee 0%,#fff4ea 38%,#fff4eadd 57%,#fff4ea80 83%,#fff4ea30 100%),url("images/hero-room.webp") center 55%/cover}
+body[data-view] .page-hero::before{background:linear-gradient(115deg,#fff9f3 0%,#fff3e8 65%,#ffe8d7 100%)}
 body[data-view] .page-hero::after{display:none}
 body[data-view] .page-hero h1{font-weight:700;color:var(--ink)}
 body[data-view] .page-hero p{color:#534d48}
@@ -963,7 +963,7 @@ body[data-view] .masthead-meta{border-color:#d9c5b6;color:#68594b}
   .hp-banner-bottom{order:2;position:relative;inset:auto;padding:16px 0 20px;justify-content:space-between;gap:12px}
   .hp-banner-bottom .hp-slider-controls{order:0;flex:0 1 auto}
   .hp-banner-note,.hp-banner-scroll{font-size:10px}
-  body[data-view] .page-hero::before{background:linear-gradient(90deg,#fff7eef7,#fff4eacb),url("images/hero-room.webp") center/cover}
+  body[data-view] .page-hero::before{background:linear-gradient(115deg,#fff9f3,#fff0e3)}
 }
 @media(max-width:560px){
   .hp-banner-content{padding-top:32px}

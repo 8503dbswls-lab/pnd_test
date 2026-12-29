@@ -23,8 +23,8 @@ const navItems = [
     [localText("클린룸 장비", "Cleanroom Equipment"), "cleanroom.html"],
     [localText("산업용 도어", "Industrial Doors"), "speed-door.html"],
     [localText("위생 설비", "Hygiene Equipment"), "hygiene.html"],
-    [localText("카탈로그 수록 설비", "Additional Catalog Equipment"), "catalog-equipment.html"],
-    [localText("카탈로그 자료실", "Catalog Downloads"), "products.html#catalogs"]
+    [localText("기타 설비 자료", "Other Equipment Resources"), "catalog-equipment.html"],
+    [localText("제품자료 다운로드", "Product Downloads"), "products.html#catalogs"]
   ]},
   { key: "location", en: "LOCATION", label: localText("오시는 길", "Location"), subtitle: localText("오시는 길", "Find us"), href: "location.html", children: [] },
   { key: "cases", en: "PROJECTS", label: localText("제작·설치사례", "Projects"), subtitle: localText("제작·설치사례", "Project stories"), href: "cases.html", children: [] },
