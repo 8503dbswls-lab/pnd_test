@@ -1,8 +1,5 @@
 /* Company overview, persistent page navigation, and section links. */
-body.company-page[data-view] .page-hero{padding:40px 0 38px}
-body.company-page[data-view] .masthead-label{font-size:13px;letter-spacing:.14em;margin-bottom:0}
-body.company-page[data-view] .page-hero h1{font-size:clamp(34px,4vw,52px);line-height:1.25}
-.company-page .company-profile-download{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin-top:6px}
+.company-page .company-profile-download{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 18px;margin:0 0 24px;padding:18px 20px;border:1px solid #eadfd5;border-radius:12px;background:#fff8f1}
 .company-profile-download .button{max-width:100%;min-height:48px;gap:14px;padding:13px 20px;white-space:normal;line-height:1.5;text-align:center}
 .company-profile-download-info{font-size:13px;line-height:1.6;color:#68594b;letter-spacing:0}
 body.company-page[data-view] .company-section-nav{position:static;top:auto;z-index:auto;background:#fbf8f4;backdrop-filter:none}
@@ -43,7 +40,6 @@ body.company-legacy-page[data-view] .company-moved{padding:80px 0;min-height:60v
 .company-moved-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--pnd-orange-dark);font-size:14px;text-decoration:underline;text-underline-offset:4px}
 .company-moved-card noscript p{font-size:14px;color:var(--muted);margin-top:18px}
 @media(max-width:900px){
-  body.company-page[data-view] .page-hero{padding:30px 0}
   body.company-page[data-view] .company-section{padding:54px 0 60px}
   .company-page .pnd-split{grid-template-columns:1fr;gap:26px}
   .company-page .pnd-split>img{width:100%;max-height:380px;margin-top:0}
