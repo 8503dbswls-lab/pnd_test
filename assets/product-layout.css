@@ -3,13 +3,6 @@
 .product-type-heading h2{font-size:27px;line-height:1.45;margin-top:8px}
 .product-overview{margin-top:64px}
 .product-overview .product-feature-layout{margin-bottom:0}
-body.product-detail-page .page-hero{padding:24px 0 20px}
-body.product-detail-page .page-hero-inner{row-gap:8px}
-body.product-detail-page .page-hero .breadcrumb{margin-bottom:0}
-body.product-detail-page .masthead-label{margin-bottom:0}
-body.product-detail-page .masthead-meta{margin-top:8px;padding-top:10px}
-body.product-detail-page .product-quick-actions{margin-top:4px;row-gap:8px}
-body.product-detail-page .detail-nav a{min-height:56px}
 body.product-detail-page main>.detail-nav+.section{padding-top:28px}
 body.product-detail-page .product-type-heading{margin-bottom:18px}
 body.product-detail-page .product-type-heading .section-kicker{display:block;line-height:1.5}
@@ -32,38 +25,17 @@ body.product-detail-page .product-type-heading .section-kicker{display:block;lin
 .product-lineup-heading p{color:var(--muted);font-size:15px;line-height:1.8}
 .product-catalog-grid .hp-business-card{background:#fffdfa}
 .product-catalog-grid .hp-business-card figure{background:#fff}
-.product-detail-page .detail-nav-inner,.product-list-page .detail-nav-inner{justify-content:flex-start;gap:28px}
 @media(max-width:760px){
  .product-lineup-group{margin-top:34px;padding-top:27px}
  .product-lineup-heading h3{font-size:23px}
- .product-detail-page .detail-nav-inner,.product-list-page .detail-nav-inner{gap:24px}
 }
 
-/* Compact the product-list introduction while retaining its navigation. */
-body.product-list-page .page-hero{padding:24px 0 20px}
-body.product-list-page .page-hero-inner{row-gap:8px}
-body.product-list-page .page-hero .breadcrumb{margin-bottom:0}
-body.product-list-page .masthead-label{margin-bottom:0}
-body.product-list-page .masthead-meta{margin-top:8px;padding-top:10px}
-body.product-list-page .product-quick-actions{margin-top:4px;row-gap:8px}
-body.product-list-page .detail-nav a{min-height:56px}
+/* Product imagery remains close to the shared page navigation. */
 body.product-list-page main>.detail-nav+.section{padding-top:28px}
 @media(max-width:760px){
- body.product-list-page .page-hero{padding:16px 0}
- body.product-list-page .page-hero-inner{row-gap:6px}
- body.product-list-page .masthead-meta{margin-top:6px;padding-top:8px}
- body.product-list-page .detail-nav a{min-height:52px}
  body.product-list-page main>.detail-nav+.section{padding-top:22px}
 }
 @media(max-width:760px){
- body.product-detail-page .page-hero{padding:16px 0}
- body.product-detail-page .page-hero-inner{row-gap:6px}
- body.product-detail-page .masthead-meta{margin-top:6px;padding-top:8px}
- body.product-detail-page .product-quick-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}
- body.product-detail-page .product-quick-actions>.button{grid-column:1/-1;justify-self:start}
- body.product-detail-page .product-quick-actions>.product-jump{min-width:0;gap:8px}
- body.product-detail-page .product-quick-actions>.product-jump:last-child:nth-child(2){grid-column:1/-1}
- body.product-detail-page .detail-nav a{min-height:52px}
  body.product-detail-page main>.detail-nav+.section{padding-top:22px}
  body.product-detail-page .product-type-heading{margin-bottom:16px}
 }

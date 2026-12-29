@@ -1,16 +1,4 @@
-/* Keep the product name and photographs prominent in the page introduction. */
-body.product-list-page[data-view] .masthead-label,
-body.product-detail-page[data-view] .masthead-label,
-body.inquiry-page[data-view] .masthead-label{
-  font-size:13px;line-height:1.5;letter-spacing:.13em;margin:0;font-weight:700;
-}
-body.product-list-page[data-view] .masthead-meta,
-body.product-detail-page[data-view] .masthead-meta,
-body.inquiry-page[data-view] .masthead-meta{display:none}
-body.product-list-page[data-view] .page-hero-inner,
-body.product-detail-page[data-view] .page-hero-inner,
-body.inquiry-page[data-view] .page-hero-inner{row-gap:7px}
-body.inquiry-page[data-view] .page-hero{padding:26px 0}
+/* Catalog availability and enquiry context. Page headers live in site-design.css. */
 .catalog-library-actions>.button.button-primary{color:#fff;font-size:14px;font-weight:650}
 .catalog-library-actions{gap:0}
 .catalog-library-info h3 a{text-underline-offset:4px}
@@ -25,7 +13,6 @@ body.inquiry-page[data-view] .page-hero{padding:26px 0}
 .inquiry-context>p{margin:8px 0 0;color:#66594f;font-size:14px;line-height:1.8}
 #inquiry{scroll-margin-top:155px}
 @media(max-width:760px){
-  body.inquiry-page[data-view] .page-hero{padding:18px 0}
   .inquiry-context{padding:17px 18px}
   .inquiry-context>strong{font-size:20px}
   .catalog-supply-note{font-size:13px;padding:11px 13px}
