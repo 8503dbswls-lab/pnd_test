@@ -56,6 +56,11 @@ body.site-design .button.button-outline:hover{color:var(--pnd-orange-dark);backg
 body.site-design .resource-actions .button:focus-visible{outline:3px solid var(--pnd-orange-dark);outline-offset:3px}
 
 /* Keep the phone and the information needed for a useful enquiry together. */
+body.site-design #inquiry{scroll-margin-top:16px}
+body.site-design .inquiry-context{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;max-width:none;padding:16px 24px}
+body.site-design .inquiry-context>span{margin:0;flex-shrink:0}
+body.site-design .inquiry-context>strong{font-size:20px}
+body.site-design .inquiry-context>p{flex:1 1 450px;margin:0;font-size:14px}
 .contact-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:stretch}
 .contact-direct,.contact-preparation{min-width:0;padding:32px;border:1px solid #eadfd4;border-radius:16px}
 .contact-direct{background:linear-gradient(135deg,#fff8ee,#fff1e5)}
@@ -103,6 +108,9 @@ html[lang="en"] .contact-direct .pnd-contact{font-size:clamp(26px,2.6vw,36px)}
   body.site-design .resource-actions .button,
   body.site-design .product-quick-actions .button{padding:12px 14px;font-size:13px;gap:10px}
   .contact-direct,.contact-preparation{padding:24px 20px;border-radius:12px}
+  body.site-design #inquiry{scroll-margin-top:12px}
+  body.site-design .inquiry-context{padding:16px 20px;gap:6px 14px}
+  body.site-design .inquiry-context>p{flex-basis:100%}
   .contact-direct .pnd-contact{font-size:clamp(27px,7.5vw,36px)}
   .contact-preparation h3{font-size:21px}
   .contact-preparation .pnd-table th,.contact-preparation .pnd-table td{padding:12px 9px;font-size:13px}
