@@ -50,7 +50,7 @@ if (header) {
       <div class="container header-inner">
         ${brand}
         <nav class="desktop-nav" aria-label="${localText("주 메뉴", "Main navigation")}">
-          ${navItems.map(item => `<div class="nav-item" data-menu-key="${item.key}"><a href="${item.href}" class="nav-link ${page === item.key || (page === "notices" && item.key === "contact") ? "active" : ""}"${item.children.length ? ' aria-expanded="false" aria-controls="mega-all"' : ""}>${item.en}<span>${escapeHTML(item.subtitle)}</span></a></div>`).join("")}
+          ${navItems.map(item => `<div class="nav-item" data-menu-key="${item.key}"><a href="${item.href}" class="nav-link ${page === item.key || (page === "notices" && item.key === "contact") ? "active" : ""}"${item.children.length ? ' aria-expanded="false" aria-controls="mega-all"' : ""}>${item.en}<span>${escapeHTML(item.subtitle)}</span></a>${item.children.length ? `<button type="button" class="nav-submenu-toggle" data-label-closed="${escapeHTML(localText(item.label + " 하위 메뉴 펼치기", "Show " + item.label.toLowerCase() + " submenu"))}" data-label-open="${escapeHTML(localText(item.label + " 하위 메뉴 접기", "Hide " + item.label.toLowerCase() + " submenu"))}" aria-label="${escapeHTML(localText(item.label + " 하위 메뉴 펼치기", "Show " + item.label.toLowerCase() + " submenu"))}" aria-expanded="false" aria-controls="mega-all"><span aria-hidden="true">⌄</span></button>` : ""}</div>`).join("")}
           <div class="mega-menu mega-all" id="mega-all"><div class="container all-menu-inner">${navItems.map(item => `<section class="all-menu-column" data-menu-key="${item.key}" aria-label="${escapeHTML(item.label)}"><h2><a href="${item.href}"><small>${item.en}</small>${escapeHTML(item.label)}</a></h2>${item.children.length ? `<ul>${item.children.map(([label, href]) => `<li><a href="${href}">${escapeHTML(label)}</a></li>`).join("")}</ul>` : ""}</section>`).join("")}</div></div>
         </nav>
         <div class="header-actions">
@@ -144,28 +144,38 @@ const desktopItems = [...document.querySelectorAll(".nav-item")];
 const desktopNav = document.querySelector(".desktop-nav");
 const desktopPanel = document.querySelector("#mega-all");
 let desktopFocusRequest = 0;
+let desktopMenuTrigger = null;
+function setDesktopExpanded(item, open) {
+  item.querySelectorAll(".nav-link[aria-controls], .nav-submenu-toggle").forEach(trigger => {
+    trigger.setAttribute("aria-expanded", String(open));
+    if (trigger.classList.contains("nav-submenu-toggle")) {
+      trigger.setAttribute("aria-label", open ? trigger.dataset.labelOpen : trigger.dataset.labelClosed);
+    }
+  });
+}
 function closeDesktopMenus() {
   cancelAnimationFrame(desktopFocusRequest);
   desktopFocusRequest = 0;
+  desktopMenuTrigger = null;
   if (desktopNav) desktopNav.classList.remove("all-open");
   desktopItems.forEach(item => {
     item.classList.remove("is-open");
-    const trigger = item.querySelector(".nav-link[aria-controls]");
-    if (trigger) trigger.setAttribute("aria-expanded", "false");
+    setDesktopExpanded(item, false);
   });
 }
-function openDesktopMenu(item) {
+function openDesktopMenu(item, trigger = item.querySelector(".nav-link")) {
   if (!desktopNav || !desktopPanel || !item.querySelector(".nav-link[aria-controls]")) return false;
+  desktopMenuTrigger = trigger;
   desktopNav.classList.add("all-open");
   desktopItems.forEach(other => {
     other.classList.toggle("is-open", other === item);
-    const trigger = other.querySelector(".nav-link[aria-controls]");
-    if (trigger) trigger.setAttribute("aria-expanded", "true");
+    setDesktopExpanded(other, true);
   });
   return true;
 }
 desktopItems.forEach(item => {
   const button = item.querySelector(".nav-link");
+  const disclosure = item.querySelector(".nav-submenu-toggle");
   const hasChildren = button.hasAttribute("aria-controls");
   button.addEventListener("click", closeDesktopMenus);
   button.addEventListener("pointerenter", event => {
@@ -177,10 +187,17 @@ desktopItems.forEach(item => {
     button.addEventListener("focus", closeDesktopMenus);
     return;
   }
-  button.addEventListener("keydown", event => {
+  // A separate native button makes the disclosure available to touch and to
+  // Enter/Space while the category link continues to navigate normally.
+  disclosure.addEventListener("click", () => {
+    if (desktopNav.classList.contains("all-open")) closeDesktopMenus();
+    else openDesktopMenu(item, disclosure);
+  });
+  const openWithKeyboard = event => {
     if (event.key === "ArrowDown") {
       event.preventDefault();
-      if (!openDesktopMenu(item)) return;
+      const trigger = event.currentTarget;
+      if (!openDesktopMenu(item, trigger)) return;
       const firstLink = desktopPanel.querySelector(`[data-menu-key="${item.dataset.menuKey}"] li a`);
       if (!firstLink) return;
       cancelAnimationFrame(desktopFocusRequest);
@@ -190,10 +207,12 @@ desktopItems.forEach(item => {
       desktopPanel.getBoundingClientRect();
       desktopFocusRequest = requestAnimationFrame(() => {
         desktopFocusRequest = 0;
-        if (desktopNav.classList.contains("all-open") && document.activeElement === button) firstLink.focus({ preventScroll: true });
+        if (desktopNav.classList.contains("all-open") && document.activeElement === trigger) firstLink.focus({ preventScroll: true });
       });
     }
-  });
+  };
+  button.addEventListener("keydown", openWithKeyboard);
+  disclosure.addEventListener("keydown", openWithKeyboard);
 });
 if (desktopNav) {
   desktopNav.addEventListener("focusout", event => {
@@ -225,7 +244,7 @@ document.querySelectorAll(".mobile-submenu a, .mobile-category-link").forEach(li
 document.addEventListener("keydown", event => {
   if (event.key !== "Escape") return;
   const openItem = document.querySelector(".nav-item.is-open");
-  if (openItem) openItem.querySelector(".nav-link").focus();
+  if (openItem) (desktopMenuTrigger || openItem.querySelector(".nav-link")).focus({ preventScroll: true });
   closeDesktopMenus();
   if (mobileNav && mobileNav.classList.contains("open")) {
     closeMobileMenu({ restoreFocus: true });
@@ -241,6 +260,35 @@ document.querySelectorAll('.detail-nav a[href^="#"]').forEach(link => {
     link.setAttribute("aria-current", "location");
   });
 });
+
+// Keep the active product tab visible without changing the page's vertical
+// position. Recheck after font loading and layout changes on narrow screens.
+const productNavs = [...document.querySelectorAll(".product-page-nav .detail-nav-inner")];
+let productNavRevealRequest = 0;
+function revealCurrentProductTab() {
+  productNavRevealRequest = 0;
+  productNavs.forEach(nav => {
+    const current = nav.querySelector('a[aria-current="page"]');
+    const maxScroll = nav.scrollWidth - nav.clientWidth;
+    if (!current || maxScroll <= 0) return;
+    const navRect = nav.getBoundingClientRect();
+    const currentRect = current.getBoundingClientRect();
+    const left = navRect.left + nav.clientLeft;
+    const right = left + nav.clientWidth;
+    const delta = currentRect.left < left ? currentRect.left - left
+      : currentRect.right > right ? currentRect.right - right : 0;
+    if (delta) nav.scrollLeft = Math.max(0, Math.min(maxScroll, nav.scrollLeft + delta));
+  });
+}
+function scheduleProductTabReveal() {
+  cancelAnimationFrame(productNavRevealRequest);
+  productNavRevealRequest = requestAnimationFrame(revealCurrentProductTab);
+}
+if (productNavs.length) {
+  scheduleProductTabReveal();
+  window.addEventListener("resize", scheduleProductTabReveal);
+  if (document.fonts) document.fonts.ready.then(scheduleProductTabReveal);
+}
 
 // Mark current section and make deep links into scope disclosures usable.
 function revealHashTarget() {
