@@ -297,6 +297,86 @@
           "sha256": "57a10719d8da9b8bdcd12a4328a9fdd31ec2b063c67cac52157fd6427f8def64"
         }
       }
+    },
+    {
+      "key": "passbox-double-leaf",
+      "source_kind": "user_upload",
+      "source_filename": "1798719819131.webp",
+      "source_sha256": "72d4f8a3e46b77b31031f3309e7132396ded7d6691ce5141d29067c1b6d15ea4",
+      "processing": "Byte-for-byte copy of the supplied WebP. No image changes.",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/passbox-double-leaf.webp",
+          "width": 1152,
+          "height": 1536,
+          "bytes": 71994,
+          "sha256": "72d4f8a3e46b77b31031f3309e7132396ded7d6691ce5141d29067c1b6d15ea4"
+        }
+      }
+    },
+    {
+      "key": "airshower-manual-installation-01",
+      "source_kind": "user_upload",
+      "source_filename": "1798719907864.webp",
+      "source_sha256": "cd1d6b110ac0603f8a01759c48822328f41186be9bb14c69fcf8bf3b38ebaa81",
+      "processing": "Byte-for-byte copy of the supplied WebP. No image changes.",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-manual-installation-01.webp",
+          "width": 1152,
+          "height": 1536,
+          "bytes": 37162,
+          "sha256": "cd1d6b110ac0603f8a01759c48822328f41186be9bb14c69fcf8bf3b38ebaa81"
+        }
+      }
+    },
+    {
+      "key": "airshower-automatic-closed",
+      "source_kind": "user_upload",
+      "source_filename": "1798719811640.webp",
+      "source_sha256": "898271b9602d2880be9d74e37576bfa5c4cfc2d1847f20fe506858aee72ab77e",
+      "processing": "Byte-for-byte copy of the supplied WebP. No image changes.",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-automatic-closed.webp",
+          "width": 1152,
+          "height": 1536,
+          "bytes": 43726,
+          "sha256": "898271b9602d2880be9d74e37576bfa5c4cfc2d1847f20fe506858aee72ab77e"
+        }
+      }
+    },
+    {
+      "key": "airshower-manual-installation-02",
+      "source_kind": "user_upload",
+      "source_filename": "1798719905115.webp",
+      "source_sha256": "4341f5a28eec6cbe5643c29d1bde484c678f9d13fb753769c3d80942fd718058",
+      "processing": "Byte-for-byte copy of the supplied WebP. No image changes.",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-manual-installation-02.webp",
+          "width": 1152,
+          "height": 1536,
+          "bytes": 29078,
+          "sha256": "4341f5a28eec6cbe5643c29d1bde484c678f9d13fb753769c3d80942fd718058"
+        }
+      }
+    },
+    {
+      "key": "airshower-automatic-open",
+      "source_kind": "user_upload",
+      "source_filename": "1798719842080.webp",
+      "source_sha256": "e824ee0c0cc9aee04d1eb7227641778b48627fcba3a43f571b4a5c4057f2083b",
+      "processing": "Byte-for-byte copy of the supplied WebP. No image changes.",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-automatic-open.webp",
+          "width": 1152,
+          "height": 1536,
+          "bytes": 69598,
+          "sha256": "e824ee0c0cc9aee04d1eb7227641778b48627fcba3a43f571b4a5c4057f2083b"
+        }
+      }
     }
   ],
   "example_image_policy": "Use the approved company photographs where available; retain the previous product example image where the new collection has no matching photograph.",
