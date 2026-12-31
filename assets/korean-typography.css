@@ -29,43 +29,42 @@ html[lang="ko"] body{
   letter-spacing:-.01em;
 }
 
-/* Regular headlines add emphasis while preserving the rounded typeface. */
+/* Bold headings and controls; the rounded Korean body stays regular. */
 html[lang="ko"] h1,
 html[lang="ko"] .page-hero h1,
 html[lang="ko"] .hp-banner .hp-banner-frame h1{
-  font-weight:400;
+  font-weight:700;
   letter-spacing:-.035em;
 }
 html[lang="ko"] h2,
 html[lang="ko"] .section-title,
 html[lang="ko"] .company-greeting-title,
 html[lang="ko"] .message-editorial .message-quote{
-  font-weight:400;
+  font-weight:700;
   letter-spacing:-.025em;
 }
 html[lang="ko"] .hp-section-head h2,
 html[lang="ko"] .hp-engineering h2,
 html[lang="ko"] .hp-contact h2{
-  font-weight:400;
+  font-weight:700;
   letter-spacing:-.03em;
 }
 html[lang="ko"] h3,
 html[lang="ko"] h4,
 html[lang="ko"] .hp-business-card h3,
 html[lang="ko"] .pnd-card h3{
-  font-weight:400;
+  font-weight:700;
   letter-spacing:-.015em;
 }
 html[lang="ko"] .nav-link span,
 html[lang="ko"] .mobile-nav-heading b,
 html[lang="ko"] .mega-links a strong,
 html[lang="ko"] .all-menu-column h2,
-html[lang="ko"] .all-menu-column li a,
 html[lang="ko"] .header-cta,
 html[lang="ko"] .button,
 html[lang="ko"] .detail-nav a,
 html[lang="ko"] .product-jump{
-  font-weight:400;
+  font-weight:700;
   letter-spacing:0;
 }
 html[lang="ko"] .pnd-table th,
