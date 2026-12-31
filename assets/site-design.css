@@ -406,3 +406,10 @@ body.site-design .catalog-equipment-detail figure.product-brief-frame>.product-b
   body.site-design .product-brief-visual{padding:24px}
   body.site-design .catalog-equipment-card>.product-brief-frame>.product-brief-visual{height:240px}
 }
+
+/* Retained catalog examples share the same frames as the new company photographs. */
+body.site-design .product-example-frame{background:#fff}
+body.site-design .hp-business-card figure img.product-example-photo{background:#fff;padding:20px;object-fit:contain}
+body.site-design .product-photo-frame img.product-example-photo{background:#fff;padding:18px;object-fit:contain}
+body.site-design .catalog-equipment-card .product-photo-frame img.product-example-photo{height:215px}
+body.site-design .catalog-equipment-card .product-example-frame figcaption{display:none}

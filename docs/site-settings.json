@@ -35,7 +35,7 @@
     "hepa-box.html": {
       "ko": "헤파박스의 청정공기 공급 역할, 필터·덕트·재질 검토 사항을 살펴보고 헤파박스 제품자료를 내려받으세요.",
       "en": "Explore HEPA box clean-air supply functions and filter, duct and material considerations, with dedicated product resources.",
-      "image": "pnd-icon.png"
+      "image": "hepa.webp"
     },
     "pass-box.html": {
       "ko": "일반형·샤워링형 패스박스와 맞춤 제작 이력, 물품 전달 기능 및 설치 검토 사항을 확인하세요. 제품자료를 제공합니다.",
@@ -55,7 +55,7 @@
     "speed-door.html": {
       "ko": "스피드도어·방열문·슬라이딩 도어의 구성과 출입구 적용 조건을 살펴보고 산업용 도어 카탈로그를 내려받으세요.",
       "en": "Explore speed doors, insulated doors and sliding doors, including entrance requirements and the industrial-door catalog.",
-      "image": "pnd-icon.png"
+      "image": "speed.webp"
     },
     "hygiene.html": {
       "ko": "손 세정대, 손 소독기·건조기, 장화 세척 장비의 기능과 작업장 입실 동선에 필요한 위생 설비를 살펴보세요.",

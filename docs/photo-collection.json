@@ -214,5 +214,19 @@
       }
     }
   ],
-  "unpictured_products": "Retain product descriptions and catalog resources. Do not substitute photographs of a different product."
+  "example_image_policy": "Use the approved company photographs where available; retain the previous product example image where the new collection has no matching photograph.",
+  "retained_product_examples": [
+    "assets/images/air-sterilizer.webp",
+    "assets/images/bench.webp",
+    "assets/images/damper.webp",
+    "assets/images/efu.webp",
+    "assets/images/ffu.webp",
+    "assets/images/foreign-matter-extractor.webp",
+    "assets/images/hepa.webp",
+    "assets/images/locker.webp",
+    "assets/images/mcu.webp",
+    "assets/images/metal-detector.webp",
+    "assets/images/passbox-shower.webp",
+    "assets/images/speed.webp"
+  ]
 }
