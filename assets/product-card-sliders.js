@@ -4,16 +4,22 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const english = document.documentElement.lang.startsWith('en');
   document.querySelectorAll('[data-product-carousel]').forEach(carousel => {
+    const surface = carousel.closest('.product-slideshow-card') || carousel;
     const viewport = carousel.querySelector('.product-photo-viewport');
     const track = carousel.querySelector('.product-photo-track');
     const link = carousel.querySelector('.product-photo-link');
+    if (!viewport || !track || !link) return;
     const slides = Array.from(track.children);
     if (slides.length < 2) return;
-    const controls = carousel.querySelector('.product-photo-controls');
+    const controls = surface.querySelector('.product-photo-controls');
+    if (!controls) return;
+    const previous = controls.querySelector('[data-carousel-action="previous"]');
     const toggle = controls.querySelector('[data-carousel-action="toggle"]');
+    const next = controls.querySelector('[data-carousel-action="next"]');
     const caption = carousel.querySelector('.product-photo-caption');
     const count = carousel.querySelector('.product-photo-count');
     const captionRow = carousel.querySelector('figcaption');
+    if (!previous || !toggle || !next || !caption || !count || !captionRow) return;
     const interval = Number(carousel.dataset.interval) || 3500;
     let index = 0, position = 1, timer = null, animationTimer = null;
     let animating = false, inView = false, hovered = false, focused = false;
@@ -87,32 +93,32 @@
     track.addEventListener('transitionend', event => {
       if (event.target === track && event.propertyName === 'transform') finishTransition();
     });
-    controls.querySelector('[data-carousel-action="previous"]').addEventListener('click', () => choose(-1));
-    controls.querySelector('[data-carousel-action="next"]').addEventListener('click', () => choose(1));
+    previous.addEventListener('click', () => choose(-1));
+    next.addEventListener('click', () => choose(1));
     toggle.addEventListener('click', () => {
       paused = !paused;
       allowInteractionPlayback = !paused;
       schedule();
     });
-    viewport.addEventListener('keydown', event => {
+    surface.addEventListener('keydown', event => {
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
       event.preventDefault();
       choose(event.key === 'ArrowLeft' ? -1 : 1);
     });
-    carousel.addEventListener('pointerenter', event => {
+    surface.addEventListener('pointerenter', event => {
       if (event.pointerType !== 'mouse') return;
       hovered = true; allowInteractionPlayback = false; schedule();
     });
-    carousel.addEventListener('pointerleave', event => {
+    surface.addEventListener('pointerleave', event => {
       if (event.pointerType !== 'mouse') return;
       hovered = false; schedule();
     });
-    carousel.addEventListener('focusin', () => {
+    surface.addEventListener('focusin', () => {
       focused = true; allowInteractionPlayback = false; schedule();
     });
-    carousel.addEventListener('focusout', () => {
+    surface.addEventListener('focusout', () => {
       requestAnimationFrame(() => {
-        focused = carousel.contains(document.activeElement);
+        focused = surface.contains(document.activeElement);
         if (!focused) allowInteractionPlayback = false;
         schedule();
       });
