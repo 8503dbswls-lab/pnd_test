@@ -275,6 +275,28 @@
           "sha256": "0d2c8f1384588acab8cc1aede7d35f1dea584a4d459750dcf07785741f3d2154"
         }
       }
+    },
+    {
+      "key": "passbox-installation",
+      "collection_number": 40,
+      "source_archive_member": "패스박스/KakaoTalk_20251219_171809977_04.jpg",
+      "source_sha256": "00752e0c049ad155f509c85d3c2cd44dcc314c11142c259b156016caffbd2401",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/passbox-installation.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 61524,
+          "sha256": "568cf6e579925fd77b579192f9902d010f7803176144652706da23ec36e0df94"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/passbox-installation-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 31086,
+          "sha256": "57a10719d8da9b8bdcd12a4328a9fdd31ec2b063c67cac52157fd6427f8def64"
+        }
+      }
     }
   ],
   "example_image_policy": "Use the approved company photographs where available; retain the previous product example image where the new collection has no matching photograph.",
