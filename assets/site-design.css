@@ -29,10 +29,9 @@ body.site-design .hp-contact-actions .manual-home-link{font-size:14px}
 
 /* A visible disclosure control also works on large touch screens. */
 body.site-design .nav-item{align-items:stretch}
-body.site-design .nav-submenu-toggle{display:grid;place-items:center;align-self:center;flex:0 0 44px;width:44px;min-height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:#827469}
-body.site-design .nav-submenu-toggle span{display:block;font-family:Arial,sans-serif;font-size:19px;line-height:1;transition:transform .18s ease}
-body.site-design .nav-submenu-toggle:hover,body.site-design .nav-submenu-toggle[aria-expanded="true"]{color:var(--pnd-orange-dark);background:#fff3e8}
-body.site-design .nav-submenu-toggle[aria-expanded="true"] span{transform:rotate(180deg)}
+body.site-design .nav-submenu-toggle{display:grid;place-items:center;align-self:center;flex:0 0 44px;width:44px;min-height:44px;padding:0;border:0;border-radius:6px;background:transparent;color:#827469}
+body.site-design .nav-submenu-toggle span{display:block;width:7px;height:7px;margin-top:-3px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;font-size:0;line-height:0;transform:rotate(45deg);transition:none}
+body.site-design .nav-submenu-toggle:hover{color:var(--pnd-orange-dark);background:transparent}
 body.site-design .nav-submenu-toggle:focus-visible{outline:2px solid var(--pnd-orange-dark);outline-offset:1px}
 
 /* Page tabs share one appearance; the number of links determines the layout. */
@@ -116,7 +115,7 @@ html[lang="en"] .contact-direct .pnd-contact{font-size:clamp(26px,2.6vw,36px)}
   .contact-preparation .pnd-table th,.contact-preparation .pnd-table td{padding:12px 9px;font-size:13px}
   .contact-preparation .pnd-table th{width:32%}
 }
-@media(prefers-reduced-motion:reduce){body.site-design .nav-submenu-toggle span{transition:none}body.site-design .hp-business-card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){body.site-design .hp-business-card:hover{transform:none}}
 @media print{
   body.site-design[data-view] .page-hero{padding:24px 0}
   body.site-design[data-view] .page-hero-inner{min-height:0}
