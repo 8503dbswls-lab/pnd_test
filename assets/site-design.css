@@ -335,3 +335,74 @@ body.site-design .footer-meta{border-color:#d3dde4;padding-bottom:28px}
   body.site-design[data-view] .page-hero-inner{min-height:0}
   body.site-design[data-view] main>.detail-nav{display:none}
 }
+
+/* Approved company photographs: preserve the complete product and its proportions. */
+body.site-design .hp-business-card figure.site-photo-frame,
+body.site-design .hp-business-card figure.product-brief-frame{
+  height:auto;padding:0;overflow:hidden;background:#f4f2ee;border:1px solid var(--line);border-radius:4px;align-items:stretch
+}
+body.site-design .hp-business-card figure img.site-photo{
+  display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center;
+  padding:0;background:#f4f2ee;border-radius:0
+}
+body.site-design .product-primary-grid .hp-business-card figure img.site-photo,
+body.site-design .product-primary-grid .product-brief-visual{aspect-ratio:3/4}
+body.site-design .hp-business-card figure figcaption,
+body.site-design .product-photo-frame figcaption,
+body.site-design .product-brief-frame figcaption,
+body.site-design .site-installation-photo figcaption,
+body.site-design .site-photo-frame figcaption{
+  display:flex;align-items:center;align-self:stretch;width:100%;min-height:40px;padding:9px 12px;margin:0;
+  font-size:11px;font-weight:400;line-height:1.6;letter-spacing:0;color:var(--muted);
+  background:#fff;border-top:1px solid var(--line);text-align:left
+}
+body.site-design .product-photo-frame,
+body.site-design .pnd-card>.product-brief-frame{
+  margin:0 0 22px;border:1px solid var(--line);border-radius:4px;overflow:hidden
+}
+body.site-design .product-photo-frame img.site-photo{
+  display:block;width:100%;height:320px;max-height:none;aspect-ratio:auto;object-fit:contain;
+  object-position:center;margin:0;padding:0;background:#f4f2ee;border-radius:0
+}
+body.site-design .site-installation-photo{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:var(--pnd-radius)}
+body.site-design .site-installation-photo>img.site-photo,
+body.site-design .site-photo-frame>img.site-photo.landscape-photo{
+  display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;margin:0;padding:0;border:0;border-radius:0;background:#f4f2ee
+}
+
+/* Clear product information where this collection has no matching photograph. */
+body.site-design .product-brief-visual{
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  width:100%;min-width:0;min-height:0;height:auto;aspect-ratio:4/3;padding:clamp(18px,2.5vw,32px);
+  color:var(--ink);background:linear-gradient(145deg,#fffaf5,#fff0e3);overflow:hidden
+}
+body.site-design .product-brief-visual .brief-eyebrow{
+  font-size:10px;font-weight:700;line-height:1.5;letter-spacing:.08em;color:var(--pnd-orange-dark);margin-bottom:18px
+}
+body.site-design .product-brief-visual strong{
+  display:block;font-family:Arial,sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,50px);
+  line-height:1.08;letter-spacing:-.04em;overflow-wrap:anywhere
+}
+body.site-design .product-brief-visual .brief-rule{width:34px;height:2px;min-height:2px;background:var(--pnd-orange);margin:22px 0 16px}
+body.site-design .product-brief-visual p{font-size:13px;font-weight:400;line-height:1.7;margin:0;min-height:0;color:var(--muted)}
+body.site-design .hp-business-card .product-brief-visual{padding:20px;min-height:220px}
+body.site-design .hp-business-card .product-brief-visual strong{font-size:clamp(28px,2.6vw,38px)}
+body.site-design .hp-business-card .product-brief-visual .brief-eyebrow{font-size:9px;margin-bottom:12px}
+body.site-design .hp-business-card .product-brief-visual .brief-rule{margin:14px 0 12px}
+body.site-design .hp-business-card .product-brief-visual p{font-size:12px;line-height:1.6;min-height:0}
+body.site-design .pnd-card>.product-brief-frame>.product-brief-visual{height:320px;aspect-ratio:auto}
+body.site-design .catalog-equipment-card .product-brief-visual strong,
+body.site-design .product-catalog-grid .product-brief-visual strong{font-size:clamp(23px,2.2vw,32px)}
+body.site-design .catalog-equipment-card>.product-brief-frame>.product-brief-visual{height:215px}
+body.site-design .catalog-equipment-detail figure.product-brief-frame{border:1px solid var(--line);border-radius:var(--pnd-radius);overflow:hidden}
+body.site-design .catalog-equipment-detail figure.product-brief-frame>.product-brief-visual{aspect-ratio:4/3;min-height:260px}
+
+@media(max-width:760px){
+  body.site-design .product-primary-grid .hp-business-card figure img.site-photo,
+  body.site-design .product-primary-grid .product-brief-visual{aspect-ratio:3/4;max-height:440px}
+  body.site-design .product-photo-frame img.site-photo,
+  body.site-design .pnd-card>.product-brief-frame>.product-brief-visual{height:320px}
+  body.site-design .product-brief-visual strong{font-size:36px}
+  body.site-design .product-brief-visual{padding:24px}
+  body.site-design .catalog-equipment-card>.product-brief-frame>.product-brief-visual{height:240px}
+}

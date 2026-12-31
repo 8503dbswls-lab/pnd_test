@@ -1,16 +1,16 @@
 {
   "base_url": "https://8503dbswls-lab.github.io/pnd_test/",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "pages": {
     "index.html": {
       "ko": "에어샤워기·헤파박스·패스박스의 설계, 제작과 설치. 제품 종류와 설치 조건을 확인하고 피엔디산업에 문의하세요.",
       "en": "Air showers, HEPA boxes and pass boxes designed and manufactured for your site. Explore product types and discuss your installation requirements with P&D INDUSTRY.",
-      "image": "air-cargo.webp"
+      "image": "field-20261231/airshower-manual.webp"
     },
     "company.html": {
       "ko": "피엔디산업의 회사 개요, 보유 제조 설비, 주요 연혁과 대표 인사말·비전을 한 페이지에서 확인하세요.",
       "en": "Learn about P&D INDUSTRY's company profile, manufacturing equipment, history, CEO message and values in one place.",
-      "image": "pnd-icon.png"
+      "image": "field-20261231/company-installation.webp"
     },
     "certifications.html": {
       "ko": "피엔디산업의 인증서와 특허 이미지를 확인하세요.",
@@ -23,44 +23,44 @@
       "image": "pnd-icon.png"
     },
     "products.html": {
-      "ko": "에어샤워기·헤파박스·패스박스부터 관련 청정설비까지 사진으로 살펴보고 제품별 카탈로그를 내려받으세요.",
-      "en": "Browse air showers, HEPA boxes, pass boxes and related cleanroom equipment by photograph, and download product catalogs.",
-      "image": "air-cargo.webp"
+      "ko": "에어샤워기·헤파박스·패스박스부터 관련 청정설비까지 제품 구성과 적용 분야를 살펴보고 제품별 카탈로그를 내려받으세요.",
+      "en": "Explore air showers, HEPA boxes, pass boxes and related cleanroom equipment, and download product catalogs.",
+      "image": "field-20261231/airshower-manual.webp"
     },
     "air-shower.html": {
       "ko": "자동문·수동문·대물용 에어샤워기의 사진, 역할, 주요 기능과 사양 검토 사항을 확인하고 카탈로그·사용설명서를 찾아보세요.",
       "en": "View automatic-door, manual-door and cargo air showers, compare functions and specification considerations, and find catalogs and manuals.",
-      "image": "air-cargo.webp"
+      "image": "field-20261231/airshower-manual.webp"
     },
     "hepa-box.html": {
-      "ko": "헤파박스의 사진과 청정공기 공급 역할, 필터·덕트·재질 검토 사항을 살펴보고 헤파박스 제품자료를 내려받으세요.",
-      "en": "Explore HEPA box photographs, clean-air supply functions and filter, duct and material considerations, with a HEPA box product resources.",
-      "image": "hepa.webp"
+      "ko": "헤파박스의 청정공기 공급 역할, 필터·덕트·재질 검토 사항을 살펴보고 헤파박스 제품자료를 내려받으세요.",
+      "en": "Explore HEPA box clean-air supply functions and filter, duct and material considerations, with dedicated product resources.",
+      "image": "pnd-icon.png"
     },
     "pass-box.html": {
       "ko": "일반형·샤워링형 패스박스와 맞춤 제작 이력, 물품 전달 기능 및 설치 검토 사항을 확인하세요. 제품자료를 제공합니다.",
       "en": "Explore standard and showering pass boxes, documented custom configurations, material-transfer functions and installation considerations.",
-      "image": "passbox-shower.webp"
+      "image": "field-20261231/passbox-front.webp"
     },
     "filter-units.html": {
       "ko": "BFU·FFU·EFU·MCU, 헤파박스와 릴리프 댐퍼, L.C.U 제어 구성을 살펴보고 필터 유닛·제어 자료 모음를 확인하세요.",
       "en": "Review BFU, FFU, EFU and MCU equipment, HEPA boxes, relief dampers and L.C.U controls in the filter-unit product resources.",
-      "image": "ffu.webp"
+      "image": "field-20261231/bfu-installation.webp"
     },
     "cleanroom.html": {
-      "ko": "클린부스·클린벤치·클린라커의 사진, 기능과 적용 환경을 살펴보고 청정 작업공간 구성에 필요한 검토 사항을 확인하세요.",
+      "ko": "클린부스 설치 사례와 클린벤치·클린라커의 기능, 적용 환경 및 청정 작업공간 구성에 필요한 검토 사항을 확인하세요.",
       "en": "View clean booths, clean benches and clean lockers, with their functions, application environments and planning considerations.",
-      "image": "booth.webp"
+      "image": "field-20261231/clean-booth.webp"
     },
     "speed-door.html": {
       "ko": "스피드도어·방열문·슬라이딩 도어의 구성과 출입구 적용 조건을 살펴보고 산업용 도어 카탈로그를 내려받으세요.",
       "en": "Explore speed doors, insulated doors and sliding doors, including entrance requirements and the industrial-door catalog.",
-      "image": "speed.webp"
+      "image": "pnd-icon.png"
     },
     "hygiene.html": {
       "ko": "손 세정대, 손 소독기·건조기, 장화 세척 장비의 기능과 작업장 입실 동선에 필요한 위생 설비를 살펴보세요.",
       "en": "Review hand-washing stations, hand sanitizers and dryers, and boot-cleaning equipment for workplace entry hygiene.",
-      "image": "hygiene.webp"
+      "image": "field-20261231/hygiene-installation.webp"
     },
     "catalog-equipment.html": {
       "ko": "기존 자료에 수록된 공기조화기, 공기 살균기, 금속 검출기, 이물질 흡입기와 위생구역 구성을 소개합니다. 공급 여부는 개별 문의해 주세요.",
@@ -75,12 +75,12 @@
     "cases.html": {
       "ko": "피엔디산업 네이버 블로그에서 제품 제작 과정, 납품·설치사례와 최신 프로젝트를 확인할 수 있도록 안내합니다.",
       "en": "Visit the P&D INDUSTRY Naver blog for manufacturing processes, delivery and installation stories, and recent projects.",
-      "image": "pnd-icon.png"
+      "image": "field-20261231/cargo-installation.webp"
     },
     "contact.html": {
       "ko": "피엔디산업의 제품 사양·견적 상담과 전화 문의를 안내합니다. 제품 종류, 설치 환경, 필요 사양과 희망 납기를 준비해 주세요.",
       "en": "Contact P&D INDUSTRY for quotations and technical enquiries. Prepare the product type, installation environment, specifications and requested schedule.",
-      "image": "air-cargo.webp"
+      "image": "field-20261231/airshower-manual.webp"
     },
     "support.html": {
       "ko": "컬러 터치 HMI 적용 에어샤워기의 운전·점검 가이드와 HMI 조작 화면 가이드를 보고 내려받으세요. 적용 화면을 먼저 확인해 주세요.",

@@ -1,0 +1,218 @@
+{
+  "collection": "Company-supplied promotional photographs",
+  "date": "2026-12-31",
+  "processing": "Format conversion and proportional resizing only. No product alteration or background replacement.",
+  "photos": [
+    {
+      "key": "airshower-manual",
+      "collection_number": 27,
+      "source_sha256": "12c7f45b54c5e9b7829adcc2d2d413caf8bc20d4a4a515eac1607a491c05cd7b",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-manual.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 219432,
+          "sha256": "08384df73c2d84902a949d794836d3e8c754dab2f01ca05c915888e432e5606c"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/airshower-manual-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 88464,
+          "sha256": "2386dee23feea850dbbdecd33d31c29a3fb737068c0936231c9e423e66dc8d0c"
+        }
+      }
+    },
+    {
+      "key": "airshower-cargo",
+      "collection_number": 15,
+      "source_sha256": "d2cbf93ca361c944ae9b9cd94920cc6d0acd940fe2168caa7963f31ef6dd3235",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-cargo.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 177984,
+          "sha256": "daee3a0f1f989f6b93c2f6e3837730bd5574bda687a992f019946a00c3e2aa93"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/airshower-cargo-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 71876,
+          "sha256": "796c9bb51639398c43eb9021192b8699a83e1811bfdd6308a741bcc0b5efde55"
+        }
+      }
+    },
+    {
+      "key": "passbox-angle",
+      "collection_number": 39,
+      "source_sha256": "49dea40bd9350dc162dcadc2ed82caaa3916cc93abcf1f6d78d32f733f448ccd",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/passbox-angle.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 43072,
+          "sha256": "0dd3ab900c18d5cd1736ee80ab80ca182a71eccaec8fab96cba6d56f2d0c2bde"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/passbox-angle-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 21812,
+          "sha256": "84777e0811b309e06a1c2b734041ce5ce0950b841e41cf8d6774aa953824b50b"
+        }
+      }
+    },
+    {
+      "key": "airshower-automatic",
+      "collection_number": 31,
+      "source_sha256": "6c468eb5ce7e824cba8de5acc7257e0971102b257488550ab817deedfdc02ce2",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-automatic.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 76190,
+          "sha256": "d0eaf331fabe3c48a1be65472c78af2dd5fd92f2cd4131b5bf9d3dc4122b2e70"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/airshower-automatic-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 36288,
+          "sha256": "9770f85691ff35d877a18801a3a25060bfc597103f07b6e9432da9bb5085dae2"
+        }
+      }
+    },
+    {
+      "key": "passbox-front",
+      "collection_number": 38,
+      "source_sha256": "0a3bb90ea1bdb11b1344cdedf2962cc314432b6e735d597cecab85d7005142e3",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/passbox-front.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 36592,
+          "sha256": "020a663c8381af50a14f9b1f2c4885e93e7fb885361dbf66343b48b43e26c1c0"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/passbox-front-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 17622,
+          "sha256": "6b5e779b64fde63fee565898631570e9913ab89582e27f1b6d79801c1e009386"
+        }
+      }
+    },
+    {
+      "key": "clean-booth",
+      "collection_number": 36,
+      "source_sha256": "a9909f85e0154eeb93f55185846198838baa0a576ae7362a62dc0a3b5e37d9b6",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/clean-booth.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 186844,
+          "sha256": "736f6e3055ec7b8ffd7805c2ce51a8eba38dec9de427681e1a950f2c16c4ed08"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/clean-booth-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 86850,
+          "sha256": "a78d563df3406f0bea3a56499c7c7bdcd791b8a50c82948940d43b742a7f0ec1"
+        }
+      }
+    },
+    {
+      "key": "bfu-installation",
+      "collection_number": 1,
+      "source_sha256": "6cb4ffebcfb46c061ebfd9dceb380cf9a2ae8d30711753cb2ea9f7f4f06ad485",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/bfu-installation.webp",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 139816,
+          "sha256": "2d6dea3aded940b236a108bc588ca43d81360d3d2b5dfff8388ae7b0ef3af941"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/bfu-installation-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 45786,
+          "sha256": "27dc62a7b425e1e8ab3d5b3453baad839e79e12fa102f395dc460f9aef76ce13"
+        }
+      }
+    },
+    {
+      "key": "hygiene-installation",
+      "collection_number": 23,
+      "source_sha256": "eddfec71ff029b0056dc1c1f3a81115663776106fa62504a4f2e09fd648fe113",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/hygiene-installation.webp",
+          "width": 1600,
+          "height": 1200,
+          "bytes": 159716,
+          "sha256": "e820d0a46c8a0aa2e9481152aa9f1d374023886ef1dec7269306df1e6c690792"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/hygiene-installation-small.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 57922,
+          "sha256": "16a8c510b57184c5f54ad697ddf76753a7f490b14bc1bc3fe7ede5d353af4f5c"
+        }
+      }
+    },
+    {
+      "key": "company-installation",
+      "collection_number": 22,
+      "source_sha256": "b1435042bf739ec73bdb2b3005497f4bef36e1124efc4c4384539eec7ff22b58",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/company-installation.webp",
+          "width": 1600,
+          "height": 1200,
+          "bytes": 52636,
+          "sha256": "fb68a69cae95c987d045da88d0b098c7e418b37437135664e358519815d9a1fc"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/company-installation-small.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 26206,
+          "sha256": "8730e8ca706ae121fc9833b10dbfe4cabf610640f591add5baae9e46d142f6da"
+        }
+      }
+    },
+    {
+      "key": "cargo-installation",
+      "collection_number": 18,
+      "source_sha256": "f550829123fd8b5ac368fcba0ec98d03b0fcc1d950c181926b3ed4e3e7693adf",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/cargo-installation.webp",
+          "width": 1600,
+          "height": 1200,
+          "bytes": 87404,
+          "sha256": "15e360e82f715381a8a5cf0cb8738b07df99e00cba14dfbfb0517685495049ac"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/cargo-installation-small.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 38150,
+          "sha256": "d7566a61dcb76efb2c9ad39f5d08b4ac77a5cc8353afe0fb2ab396c9e42b6cd5"
+        }
+      }
+    }
+  ],
+  "unpictured_products": "Retain product descriptions and catalog resources. Do not substitute photographs of a different product."
+}
