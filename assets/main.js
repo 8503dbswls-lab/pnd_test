@@ -66,7 +66,7 @@ if (header) {
 }
 
 const footer = document.querySelector("[data-site-footer]");
-if (footer) footer.innerHTML = `<footer class="site-footer"><div class="container footer-main"><div class="footer-brand">${brand}<p>${localText("클린룸 및 공기조화 설비 전문 제조기업", "Specialist manufacturer of cleanroom and HVAC equipment")}</p></div><nav class="footer-nav" aria-label="${localText("하단 메뉴", "Footer navigation")}">${navItems.map(item => `<a href="${item.href}">${escapeHTML(item.label)}</a>`).join("")}<a href="${phoneHref}">${phoneNumber}</a></nav></div><div class="container"><p class="footer-call-note">${escapeHTML(phoneNotice)}</p></div><div class="container footer-meta"><p>${localText("㈜피엔디산업 · 대표 박은영", "P&D INDUSTRY Co., Ltd. · CEO Park Eun-young")}</p><p>${localText("경기도 화성시 팔탄면 율암길 164-8", "164-8 Yuram-gil, Paltan-myeon, Hwaseong-si, Gyeonggi-do, Republic of Korea")}</p><p>TEL <a href="${phoneHref}">${phoneNumber}</a> · FAX ${localText("031-352-1249", "+82-31-352-1249")}</p><p>© <span data-year></span> P&D INDUSTRY. All rights reserved.</p></div></footer>`;
+if (footer) footer.innerHTML = `<footer class="site-footer"><div class="container footer-main"><div class="footer-brand">${brand}<p>${localText("클린룸 및 공기조화 설비 전문 제조기업", "Specialist manufacturer of cleanroom and HVAC equipment")}</p></div><nav class="footer-nav" aria-label="${localText("하단 메뉴", "Footer navigation")}">${navItems.map(item => `<a href="${item.href}">${escapeHTML(item.label)}</a>`).join("")}<a href="support.html#manuals">${localText("사용설명서", "Equipment manuals")}</a><a href="${phoneHref}">${phoneNumber}</a></nav></div><div class="container"><p class="footer-call-note">${escapeHTML(phoneNotice)}</p></div><div class="container footer-meta"><p>${localText("㈜피엔디산업 · 대표 박은영", "P&D INDUSTRY Co., Ltd. · CEO Park Eun-young")}</p><p>${localText("경기도 화성시 팔탄면 율암길 164-8", "164-8 Yuram-gil, Paltan-myeon, Hwaseong-si, Gyeonggi-do, Republic of Korea")}</p><p>TEL <a href="${phoneHref}">${phoneNumber}</a> · FAX ${localText("031-352-1249", "+82-31-352-1249")}</p><p>© <span data-year></span> P&D INDUSTRY. All rights reserved.</p></div></footer>`;
 document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
 
 const languageLinks = [...document.querySelectorAll("[data-language-target]")];
@@ -323,7 +323,7 @@ document.addEventListener("keydown", event => {
 });
 
 
-// Home-only restrained motion, with explicit pause and reduced-motion support.
+// Photograph slideshow, with explicit pause and reduced-motion support.
 const homeSlider = document.querySelector(".hp-banner-slider");
 if (homeSlider) {
   const track = homeSlider.querySelector(".hp-banner-track");
@@ -333,6 +333,7 @@ if (homeSlider) {
   track.appendChild(clone);
   const dots = [...homeSlider.querySelectorAll("[data-slide]")];
   const pause = homeSlider.querySelector(".hp-slide-pause");
+  const photoCaption = homeSlider.querySelector(".hp-banner-note");
   const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
   let current = 0, timer = null, resetTimer = null, paused = motionPreference.matches, inView = true, moving = false;
   function label() { pause.textContent = paused ? localText("자동 재생 시작", "Play slideshow") : localText("자동 재생 정지", "Pause slideshow"); }
@@ -352,6 +353,7 @@ if (homeSlider) {
     void track.offsetWidth;
     track.style.transform = "translateX(-" + current * 100 + "%)";
     const logical = current % slides.length;
+    if (photoCaption && slides[logical].dataset.caption) photoCaption.textContent = slides[logical].dataset.caption;
     slides.forEach((slide, i) => slide.setAttribute("aria-hidden", String(i !== logical)));
     dots.forEach((dot, i) => dot.setAttribute("aria-pressed", String(i === logical)));
     homeSlider.querySelector(".hp-slide-count").textContent = String(logical + 1).padStart(2, "0") + " / " + String(slides.length).padStart(2,"0");
@@ -378,17 +380,4 @@ if (homeSlider) {
   if ("IntersectionObserver" in window) new IntersectionObserver(entries => { inView = entries[0].isIntersecting; schedule(); }, {threshold: .15}).observe(homeSlider);
   label();
   schedule();
-}
-const homeMotionTargets = document.querySelectorAll(".home-premium .hp-section-head, .home-premium .hp-business-card, .home-premium .hp-engineering-intro, .home-premium .hp-steps li, .home-premium .hp-cert-grid article, .home-premium .hp-contact-inner");
-const homeReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-if ("IntersectionObserver" in window && !homeReducedMotion.matches) {
-  const entranceObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) { entry.target.classList.remove("hp-awaiting"); entranceObserver.unobserve(entry.target); }
-    });
-  }, { threshold: 0.08 });
-  homeMotionTargets.forEach(el => { el.classList.add("hp-motion", "hp-awaiting"); entranceObserver.observe(el); });
-  homeReducedMotion.addEventListener("change", event => {
-    if (event.matches) { homeMotionTargets.forEach(el => el.classList.remove("hp-awaiting")); entranceObserver.disconnect(); }
-  });
 }

@@ -212,6 +212,69 @@
           "sha256": "d7566a61dcb76efb2c9ad39f5d08b4ac77a5cc8353afe0fb2ab396c9e42b6cd5"
         }
       }
+    },
+    {
+      "key": "airshower-interior-scale",
+      "collection_number": 13,
+      "source_sha256": "ac9bf594da1669504e13be8f2cad9027b5e34cbe4081e946a219d3afa1644e14",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-interior-scale.webp",
+          "width": 1440,
+          "height": 1920,
+          "bytes": 375782,
+          "sha256": "14b037a13cdcc011867f48112772b16fa1d36255b1920b334e03dfc4e0d6b225"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/airshower-interior-scale-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 106124,
+          "sha256": "7cebe33aaed63c021315625041ec6e6ac66fb632e37a99e548ebec69ad5e97c8"
+        }
+      }
+    },
+    {
+      "key": "airshower-large-entrance",
+      "collection_number": 10,
+      "source_sha256": "922c96e74b0d7cf0de458154adb026c438e4fdc0262add1db9693e79e112944e",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/airshower-large-entrance.webp",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 236432,
+          "sha256": "491732e61603e3dd8d5df6a7a380525f031d639176d9f73f7dcdfc243e38f3e9"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/airshower-large-entrance-small.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 81936,
+          "sha256": "db854c65dbc408ffda4f3e7e55b80270b35f1315318dc1e00fecf33985056124"
+        }
+      }
+    },
+    {
+      "key": "bfu-ceiling-installation",
+      "collection_number": 1,
+      "source_sha256": "6cb4ffebcfb46c061ebfd9dceb380cf9a2ae8d30711753cb2ea9f7f4f06ad485",
+      "variants": {
+        "full": {
+          "path": "assets/images/field-20261231/bfu-ceiling-installation.webp",
+          "width": 1440,
+          "height": 1920,
+          "bytes": 203892,
+          "sha256": "6a3a90ec4fe55027ad1df3e3f186b9ad4fa86982c91617b15cc7adf2336f1e63"
+        },
+        "small": {
+          "path": "assets/images/field-20261231/bfu-ceiling-installation-small.webp",
+          "width": 720,
+          "height": 960,
+          "bytes": 41594,
+          "sha256": "0d2c8f1384588acab8cc1aede7d35f1dea584a4d459750dcf07785741f3d2154"
+        }
+      }
     }
   ],
   "example_image_policy": "Use the approved company photographs where available; retain the previous product example image where the new collection has no matching photograph.",
